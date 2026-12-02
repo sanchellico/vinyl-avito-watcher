@@ -1,0 +1,43 @@
+{
+  "token": "TELEGRAM_BOT_TOKEN",
+  "channel_id": "@your_vinyl_channel_or_-100...",
+  "wantlist_channel_id": "@your_wantlist_channel_or_-100...",
+  "listing_alert_channel_id": "@channel_for_sold_alerts",
+  "admin_ids": [],
+  "proxy": "https://tg-proxy.sanchellico.workers.dev/bot",
+  "avito_proxy": "socks5://user:pass@host:port",
+  "meshok_enabled": true,
+  "meshok_poll_interval_sec": 180,
+  "meshok_category_id": 2211,
+  "meshok_category_ids": [2211],
+  "meshok_proxy": "",
+  "meshok_queries": [
+    "винил",
+    "виниловая пластинка",
+    "LP винил"
+  ],
+  "discogs_token": "",
+  "wantlist_top_n": 3,
+  "poll_interval_sec": 120,
+  "location_id": 621540,
+  "category_id": 10,
+  "max_price": 15000,
+  "min_price": 200,
+  "queries": [
+    "винил пластинка",
+    "виниловая пластинка",
+    "LP винил",
+    "пластинки коллекция"
+  ],
+  "exclude_keywords": [
+    "cd",
+    "компакт-диск",
+    "кассета",
+    "dvd",
+    "диск dvd",
+    "бобина",
+    "магнитофонная"
+  ],
+  "require_photo": true,
+  "quiet_hours": null
+}

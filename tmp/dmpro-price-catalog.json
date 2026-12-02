@@ -1,0 +1,415 @@
+{
+  "source": "lcd-fix.ru (только Apple)",
+  "labor": {
+    "iphone": 3500,
+    "ipad": 4000,
+    "watch": 3000,
+    "macbook": 5000
+  },
+  "families": {
+    "iphone": {
+      "label": "iPhone",
+      "labor_key": "iphone",
+      "models": [
+        {
+          "name": "iPhone 17 Pro Max",
+          "display": 29800,
+          "source": "Дисплей для Apple iPhone 17 Pro Max (Оригинал 100%) (снятый)"
+        },
+        {
+          "name": "iPhone 17 Air",
+          "display": 42000,
+          "source": "Дисплей для Apple iPhone 17 Air (Оригинал 100%) (снятый)"
+        },
+        {
+          "name": "iPhone 17 Pro",
+          "display": 26800,
+          "source": "Дисплей для Apple iPhone 17 Pro (Оригинал 100%) (снятый)"
+        },
+        {
+          "name": "iPhone 17",
+          "display": 31000,
+          "source": "Дисплей для Apple iPhone 17 (Оригинал 100%) (снятый)"
+        },
+        {
+          "name": "iPhone 16 Pro Max",
+          "display": 23500,
+          "source": "Дисплей для Apple iPhone 16 Pro Max (снятый оригинал 100%)"
+        },
+        {
+          "name": "iPhone 16 Pro",
+          "display": 22000,
+          "source": "Дисплей для Apple iPhone 16 Pro (Снятый Оригинал 100%)"
+        },
+        {
+          "name": "iPhone 16",
+          "display": 14000,
+          "source": "Дисплей для Apple iPhone 16 (Оригинал 100%)"
+        },
+        {
+          "name": "iPhone 15 Pro Max",
+          "display": 22000,
+          "source": "Дисплей для Apple iPhone 15 Pro Max (Оригинал 100%)"
+        },
+        {
+          "name": "iPhone 15 Pro",
+          "display": 19000,
+          "source": "Дисплей для Apple iPhone 15 Pro (Оригинал 100%)"
+        },
+        {
+          "name": "iPhone 15 Plus",
+          "display": 14500,
+          "source": "Дисплей для Apple iPhone 15 Plus (Оригинал 100%)"
+        },
+        {
+          "name": "iPhone 15",
+          "display": 14800,
+          "source": "Дисплей для Apple iPhone 15 (Оригинал 100%)"
+        },
+        {
+          "name": "iPhone 14 Pro Max",
+          "display": 18000,
+          "source": "Дисплей для Apple iPhone 14 Pro Max (Оригинал 100%)"
+        },
+        {
+          "name": "iPhone 14 Pro",
+          "display": 17000,
+          "source": "Дисплей для Apple iPhone 14 Pro (Оригинал 100%)"
+        },
+        {
+          "name": "iPhone 14 Plus",
+          "display": 13500,
+          "source": "Дисплей для Apple iPhone 14 Plus (Оригинал 100%)"
+        },
+        {
+          "name": "iPhone 14",
+          "display": 8900,
+          "source": "Дисплей для Apple iPhone 14 (Оригинал 100%)"
+        },
+        {
+          "name": "iPhone 13 Pro Max",
+          "display": 12000,
+          "source": "Дисплей для Apple iPhone 13 Pro Max (Оригинал 100%)"
+        },
+        {
+          "name": "iPhone 13 Pro",
+          "display": 9000,
+          "source": "Дисплей для Apple iPhone 13 Pro (Оригинал 100%)(Снятый)"
+        },
+        {
+          "name": "iPhone 13 mini",
+          "display": 12600,
+          "source": "Дисплей для Apple iPhone 13 mini (Оригинал 100%)"
+        },
+        {
+          "name": "iPhone 13",
+          "display": 7600,
+          "source": "Дисплей для Apple iPhone 13 (Оригинал 100%)"
+        },
+        {
+          "name": "iPhone 12 Pro Max",
+          "display": 14000,
+          "source": "Дисплей для Apple iPhone 12 Pro Max (Оригинал 100%)"
+        },
+        {
+          "name": "iPhone 12 / 12 Pro",
+          "display": 6200,
+          "source": "Дисплей для Apple iPhone 12 / 12 Pro (Оригинал 100%)"
+        },
+        {
+          "name": "iPhone 12 mini",
+          "display": 6500,
+          "source": "Дисплей для Apple iPhone 12 mini (Оригинал 100%)"
+        },
+        {
+          "name": "iPhone 11 Pro Max",
+          "display": 4900,
+          "source": "Дисплей для Apple iPhone 11 Pro Max (Переклеенный оригинал)"
+        },
+        {
+          "name": "iPhone 11 Pro",
+          "display": 4000,
+          "source": "Дисплей для Apple iPhone 11 Pro (Переклееный Оригинал)"
+        },
+        {
+          "name": "iPhone 11",
+          "display": 3400,
+          "source": "Дисплей для Apple iPhone 11 (100% Оригинал Снятый) (с чипом)"
+        },
+        {
+          "name": "iPhone XS Max",
+          "display": 3000,
+          "source": "Дисплей для Apple iPhone XS Max (Переклееный Оригинал)"
+        },
+        {
+          "name": "iPhone XS",
+          "display": 1500,
+          "source": "Дисплей для Apple iPhone XS (Переклееный Оригинал)"
+        },
+        {
+          "name": "iPhone XR",
+          "display": 1200,
+          "source": "Дисплей для Apple iPhone XR (Переклееный Оригинал)"
+        },
+        {
+          "name": "iPhone X",
+          "display": 2500,
+          "source": "Дисплей для Apple iPhone X (Переклееный Оригинал)"
+        },
+        {
+          "name": "iPhone 8 / SE (2020/2022)",
+          "display": 1800,
+          "source": "Дисплей для Apple iPhone 8 / SE 2020/22 (черный) (Переклееный Оригинал)"
+        },
+        {
+          "name": "iPhone 8 Plus",
+          "display": 2000,
+          "source": "Дисплей для Apple iPhone 8 Plus DTP (черный) (Оригинал 100%)"
+        },
+        {
+          "name": "iPhone 7 Plus",
+          "display": 1500,
+          "source": "Дисплей для Apple iPhone 7 Plus DTP/C3F (черный) (Переклееный Оригинал)"
+        },
+        {
+          "name": "iPhone 7",
+          "display": 1000,
+          "source": "Дисплей для Apple iPhone 7 (белый) (Переклееный Оригинал)"
+        },
+        {
+          "name": "iPhone 6s",
+          "display": 700,
+          "source": "Дисплей для Apple iPhone 6s (белый) (Переклееный Оригинал)"
+        },
+        {
+          "name": "iPhone 6 Plus",
+          "display": 700,
+          "source": "Дисплей для Apple iPhone 6 Plus (белый) (Переклееный Оригинал)"
+        },
+        {
+          "name": "iPhone 6",
+          "display": 600,
+          "source": "Дисплей для Apple iPhone 6 (черный) (Переклееный Оригинал)"
+        },
+        {
+          "name": "iPhone 5s / SE (2016)",
+          "display": 1200,
+          "source": "Дисплей для Apple iPhone 5s / iPhone SE (черный) (Переклееный Оригинал)"
+        },
+        {
+          "name": "iPhone 6S Plus",
+          "display": 700,
+          "source": "Дисплей для Apple iPhone 6S Plus (черный) (Переклееный Оригинал)"
+        }
+      ]
+    },
+    "ipad": {
+      "label": "iPad",
+      "labor_key": "ipad",
+      "models": [
+        {
+          "name": "iPad Pro 13 M4",
+          "display": 62900,
+          "source": "Дисплей для Apple iPad Pro 13 M4 2024"
+        },
+        {
+          "name": "iPad Pro 11 M4",
+          "display": 59000,
+          "source": "Дисплей для Apple iPad Pro 11 M4 2024"
+        },
+        {
+          "name": "iPad Pro 12.9 (2021/2022)",
+          "display": 24500,
+          "source": "Дисплей для Apple iPad Pro 12.9 5 Gen (2021-2022)"
+        },
+        {
+          "name": "iPad Air 11 M2",
+          "display": 22500,
+          "source": "Дисплей для Apple iPad Air 11 M2 2024"
+        },
+        {
+          "name": "iPad Air 13 M2",
+          "display": 22500,
+          "source": "Дисплей для Apple iPad Air 13 M2 2024"
+        },
+        {
+          "name": "iPad Pro 11 (2021/2022)",
+          "display": 16000,
+          "source": "Дисплей для Apple iPad Pro 11 (2021)(2022)"
+        },
+        {
+          "name": "iPad Pro 12.9 (2018/2020)",
+          "display": 15200,
+          "source": "Дисплей для Apple iPad Pro 12.9 (2018)(2020)"
+        },
+        {
+          "name": "iPad Pro 11 (2018/2020)",
+          "display": 14000,
+          "source": "Дисплей для Apple iPad Pro 11.0 (2018)/(2020)"
+        },
+        {
+          "name": "iPad Air 4/5",
+          "display": 13000,
+          "source": "Дисплей для Apple iPad Air 5 / Air 4"
+        },
+        {
+          "name": "iPad mini 6",
+          "display": 12000,
+          "source": "Дисплей для Apple iPad mini 6 (FOG)"
+        },
+        {
+          "name": "iPad 10",
+          "display": 11000,
+          "source": "Дисплей для Apple iPad 10 10.9 (2022) (A2696/A2757/A2777)"
+        },
+        {
+          "name": "iPad Air 3",
+          "display": 9000,
+          "source": "Дисплей для Apple iPad Air 3 (белый) переклеенный"
+        },
+        {
+          "name": "iPad Pro 10.5",
+          "display": 9000,
+          "source": "Дисплей для Apple iPad Pro 10.5 (черный) переклеенный"
+        },
+        {
+          "name": "iPad Pro 9.7",
+          "display": 7500,
+          "source": "Дисплей для Apple iPad Pro 9,7 (черный)"
+        },
+        {
+          "name": "iPad mini 5",
+          "display": 6900,
+          "source": "Дисплей для iPad mini 5 (переклей)(ЧЕРНЫЙ)"
+        },
+        {
+          "name": "iPad Air 2",
+          "display": 6600,
+          "source": "Дисплей для iPad Air 2 (переклей)(черный)"
+        },
+        {
+          "name": "iPad mini 4",
+          "display": 6500,
+          "source": "Дисплей для iPad mini 4 (переклей)(белый)"
+        },
+        {
+          "name": "iPad 7/8/9 10.2",
+          "display": 5800,
+          "source": "Дисплей для Apple iPad 7 10.2 (2019) (A2197/A2198/A2200) / iPad 8 10.2 (2020) (A2428/A2429/A2270) / iPad 9 10.2 (2021) (A2602/A2603/A2604)"
+        },
+        {
+          "name": "iPad Air 1 / iPad 5",
+          "display": 4500,
+          "source": "Дисплей для Apple iPad Air (A1474/A1475/A1476) / iPad 5 9.7 (2017) (A1822/A1823)"
+        }
+      ]
+    },
+    "watch": {
+      "label": "Apple Watch",
+      "labor_key": "watch",
+      "models": [
+        {
+          "name": "Apple Watch SE/S5 44mm",
+          "display": 8000,
+          "source": "Дисплей для Apple Watch S5 / SE 44 мм (100% оригинал) (обычное стекло)"
+        },
+        {
+          "name": "Apple Watch SE/S5 40mm",
+          "display": 6900,
+          "source": "Дисплей для Apple Watch S5 / SE 40 мм (100% оригинал) (обычное стекло)"
+        },
+        {
+          "name": "Apple Watch S9 45mm",
+          "display": 14500,
+          "source": "Дисплей для Apple Watch S9 45 мм (100% оригинал) (обычное стекло)"
+        },
+        {
+          "name": "Apple Watch S8 45mm",
+          "display": 9000,
+          "source": "Дисплей для Apple Watch S8 45 мм (100% оригинал) (обычное стекло)"
+        },
+        {
+          "name": "Apple Watch S8 41mm",
+          "display": 9000,
+          "source": "Дисплей для Apple Watch S8 41 мм (100% оригинал) (обычное стекло)"
+        },
+        {
+          "name": "Apple Watch S7 45mm",
+          "display": 6900,
+          "source": "Дисплей для Apple Watch S7 45 мм (100% оригинал) (обычное стекло)"
+        },
+        {
+          "name": "Apple Watch S7 41mm",
+          "display": 6900,
+          "source": "Дисплей для Apple Watch S7 41 мм (100% оригинал) (обычное стекло)"
+        },
+        {
+          "name": "Apple Watch S6 44mm",
+          "display": 9300,
+          "source": "Дисплей для Apple Watch S6 44 мм (100% оригинал) (сапфир)"
+        },
+        {
+          "name": "Apple Watch S6 40mm",
+          "display": 5500,
+          "source": "Дисплей для Apple Watch S6 40 мм (100% оригинал) (обычное стекло)"
+        },
+        {
+          "name": "Apple Watch S5 44mm",
+          "display": 8100,
+          "source": "Дисплей для Apple Watch S5 44 mm (переклей)(обычное стекло)"
+        },
+        {
+          "name": "Apple Watch S5 40mm",
+          "display": 8700,
+          "source": "Дисплей для Apple Watch S5 40 mm (переклей)(сапфир)"
+        },
+        {
+          "name": "Apple Watch S4 44mm",
+          "display": 6000,
+          "source": "Дисплей для Apple Watch S4 44 мм (100% оригинал) (обычное стекло)"
+        },
+        {
+          "name": "Apple Watch S4 40mm",
+          "display": 8100,
+          "source": "Дисплей для Apple Watch S4 40 mm (переклей)(сапфир)"
+        },
+        {
+          "name": "Apple Watch S10 46mm",
+          "display": 12000,
+          "source": "Дисплей для Apple Watch S10 46 мм (100% оригинал) (обычное стекло)"
+        },
+        {
+          "name": "Apple Watch S10 42mm",
+          "display": 11700,
+          "source": "Дисплей для Apple Watch S10 42 мм (100% оригинал) (обычное стекло)"
+        }
+      ]
+    },
+    "macbook": {
+      "label": "MacBook",
+      "labor_key": "macbook",
+      "models": [
+        {
+          "name": "MacBook Air M3 / M2",
+          "display": null
+        },
+        {
+          "name": "MacBook Air M1",
+          "display": null
+        },
+        {
+          "name": "MacBook Pro 14/16 (M-series)",
+          "display": null
+        },
+        {
+          "name": "MacBook Pro 13 (Intel / M1/M2)",
+          "display": null
+        },
+        {
+          "name": "MacBook Air / Pro 2018–2019",
+          "display": null
+        }
+      ]
+    }
+  }
+}

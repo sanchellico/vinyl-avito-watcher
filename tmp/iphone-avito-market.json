@@ -1,0 +1,588 @@
+{
+  "updated": "2026-11-06T02:12:00+03:00",
+  "city": "Санкт-Петербург",
+  "source": "avito",
+  "note": "Медиана и среднее б/у Avito по СПб; часть позиций обновлена живым сбором 2026-11-06",
+  "models": [
+    {
+      "id": "iphone-11-64",
+      "name": "iPhone 11",
+      "storage": "64 ГБ",
+      "market": 9000,
+      "avg": 9196,
+      "min": 7500,
+      "max": 11000,
+      "n": 46
+    },
+    {
+      "id": "iphone-11-128",
+      "name": "iPhone 11",
+      "storage": "128 ГБ",
+      "market": 9900,
+      "avg": 9706,
+      "min": 7500,
+      "max": 12000,
+      "n": 47
+    },
+    {
+      "id": "iphone-11-256",
+      "name": "iPhone 11",
+      "storage": "256 ГБ",
+      "market": 13050,
+      "avg": 14225,
+      "min": 10000,
+      "max": 21990,
+      "n": 48
+    },
+    {
+      "id": "iphone-12-64",
+      "name": "iPhone 12",
+      "storage": "64 ГБ",
+      "market": 11999,
+      "avg": 12184,
+      "min": 9500,
+      "max": 15000,
+      "n": 48
+    },
+    {
+      "id": "iphone-12-128",
+      "name": "iPhone 12",
+      "storage": "128 ГБ",
+      "market": 13000,
+      "avg": 13737,
+      "min": 10000,
+      "max": 16000,
+      "n": 47
+    },
+    {
+      "id": "iphone-12-256",
+      "name": "iPhone 12",
+      "storage": "256 ГБ",
+      "market": 18000,
+      "avg": 20761,
+      "min": 12500,
+      "max": 23990,
+      "n": 47
+    },
+    {
+      "id": "iphone-12-pro-128",
+      "name": "iPhone 12 Pro",
+      "storage": "128 ГБ",
+      "market": 17500,
+      "avg": 18173,
+      "min": 13000,
+      "max": 22999,
+      "n": 46
+    },
+    {
+      "id": "iphone-12-pro-256",
+      "name": "iPhone 12 Pro",
+      "storage": "256 ГБ",
+      "market": 20446,
+      "avg": 21261,
+      "min": 15000,
+      "max": 28990,
+      "n": 44
+    },
+    {
+      "id": "iphone-12-pro-max-128",
+      "name": "iPhone 12 Pro Max",
+      "storage": "128 ГБ",
+      "market": 18500,
+      "avg": 19490,
+      "min": 15999,
+      "max": 25000,
+      "n": 48
+    },
+    {
+      "id": "iphone-12-pro-max-256",
+      "name": "iPhone 12 Pro Max",
+      "storage": "256 ГБ",
+      "market": 21900,
+      "avg": 21335,
+      "min": 16990,
+      "max": 25000,
+      "n": 48
+    },
+    {
+      "id": "iphone-13-128",
+      "name": "iPhone 13",
+      "storage": "128 ГБ",
+      "market": 20990,
+      "avg": 19880,
+      "min": 14990,
+      "max": 24990,
+      "n": 48
+    },
+    {
+      "id": "iphone-13-256",
+      "name": "iPhone 13",
+      "storage": "256 ГБ",
+      "market": 20300,
+      "avg": 22026,
+      "min": 18000,
+      "max": 27990,
+      "n": 47
+    },
+    {
+      "id": "iphone-13-pro-128",
+      "name": "iPhone 13 Pro",
+      "storage": "128 ГБ",
+      "market": 29990,
+      "avg": 28412,
+      "min": 21990,
+      "max": 31990,
+      "n": 48
+    },
+    {
+      "id": "iphone-13-pro-256",
+      "name": "iPhone 13 Pro",
+      "storage": "256 ГБ",
+      "market": 31990,
+      "avg": 30258,
+      "min": 21990,
+      "max": 35000,
+      "n": 48
+    },
+    {
+      "id": "iphone-13-pro-max-128",
+      "name": "iPhone 13 Pro Max",
+      "storage": "128 ГБ",
+      "market": 29900,
+      "avg": 30266,
+      "min": 23000,
+      "max": 40000,
+      "n": 47
+    },
+    {
+      "id": "iphone-13-pro-max-256",
+      "name": "iPhone 13 Pro Max",
+      "storage": "256 ГБ",
+      "market": 31990,
+      "avg": 32024,
+      "min": 26500,
+      "max": 43490,
+      "n": 48
+    },
+    {
+      "id": "iphone-13-pro-max-512",
+      "name": "iPhone 13 Pro Max",
+      "storage": "512 ГБ",
+      "market": 43900,
+      "avg": 40376,
+      "min": 28000,
+      "max": 47990,
+      "n": 48
+    },
+    {
+      "id": "iphone-14-128",
+      "name": "iPhone 14",
+      "storage": "128 ГБ",
+      "market": 23990,
+      "avg": 24123,
+      "min": 19000,
+      "max": 27990,
+      "n": 48
+    },
+    {
+      "id": "iphone-14-256",
+      "name": "iPhone 14",
+      "storage": "256 ГБ",
+      "market": 31495,
+      "avg": 30604,
+      "min": 22200,
+      "max": 36490,
+      "n": 48
+    },
+    {
+      "id": "iphone-14-plus-128",
+      "name": "iPhone 14 Plus",
+      "storage": "128 ГБ",
+      "market": 30495,
+      "avg": 29978,
+      "min": 25000,
+      "max": 32999,
+      "n": 48
+    },
+    {
+      "id": "iphone-14-plus-256",
+      "name": "iPhone 14 Plus",
+      "storage": "256 ГБ",
+      "market": 35900,
+      "avg": 35708,
+      "min": 31000,
+      "max": 37990,
+      "n": 48
+    },
+    {
+      "id": "iphone-14-pro-128",
+      "name": "iPhone 14 Pro",
+      "storage": "128 ГБ",
+      "market": 34990,
+      "avg": 34581,
+      "min": 28493,
+      "max": 36990,
+      "n": 48
+    },
+    {
+      "id": "iphone-14-pro-256",
+      "name": "iPhone 14 Pro",
+      "storage": "256 ГБ",
+      "market": 37995,
+      "avg": 37150,
+      "min": 28990,
+      "max": 40000,
+      "n": 48
+    },
+    {
+      "id": "iphone-14-pro-512",
+      "name": "iPhone 14 Pro",
+      "storage": "512 ГБ",
+      "market": 49990,
+      "avg": 52259,
+      "min": 36500,
+      "max": 59390,
+      "n": 48
+    },
+    {
+      "id": "iphone-14-pro-max-128",
+      "name": "iPhone 14 Pro Max",
+      "storage": "128 ГБ",
+      "market": 37000,
+      "avg": 37683,
+      "min": 30000,
+      "max": 45000,
+      "n": 48
+    },
+    {
+      "id": "iphone-14-pro-max-256",
+      "name": "iPhone 14 Pro Max",
+      "storage": "256 ГБ",
+      "market": 39500,
+      "avg": 41200,
+      "min": 35000,
+      "max": 45000,
+      "n": 48
+    },
+    {
+      "id": "iphone-14-pro-max-512",
+      "name": "iPhone 14 Pro Max",
+      "storage": "512 ГБ",
+      "market": 44990,
+      "avg": 46800,
+      "min": 40000,
+      "max": 54000,
+      "n": 20
+    },
+    {
+      "id": "iphone-15-128",
+      "name": "iPhone 15",
+      "storage": "128 ГБ",
+      "market": 33990,
+      "avg": 34800,
+      "min": 30000,
+      "max": 36052,
+      "n": 48
+    },
+    {
+      "id": "iphone-15-256",
+      "name": "iPhone 15",
+      "storage": "256 ГБ",
+      "market": 36990,
+      "avg": 38200,
+      "min": 32000,
+      "max": 43000,
+      "n": 30
+    },
+    {
+      "id": "iphone-15-plus-128",
+      "name": "iPhone 15 Plus",
+      "storage": "128 ГБ",
+      "market": 34990,
+      "avg": 36100,
+      "min": 30000,
+      "max": 41000,
+      "n": 18
+    },
+    {
+      "id": "iphone-15-plus-256",
+      "name": "iPhone 15 Plus",
+      "storage": "256 ГБ",
+      "market": 38490,
+      "avg": 39800,
+      "min": 34000,
+      "max": 45000,
+      "n": 14
+    },
+    {
+      "id": "iphone-15-pro-128",
+      "name": "iPhone 15 Pro",
+      "storage": "128 ГБ",
+      "market": 43995,
+      "avg": 44800,
+      "min": 40000,
+      "max": 45990,
+      "n": 48
+    },
+    {
+      "id": "iphone-15-pro-256",
+      "name": "iPhone 15 Pro",
+      "storage": "256 ГБ",
+      "market": 47990,
+      "avg": 49500,
+      "min": 43000,
+      "max": 56000,
+      "n": 28
+    },
+    {
+      "id": "iphone-15-pro-512",
+      "name": "iPhone 15 Pro",
+      "storage": "512 ГБ",
+      "market": 54990,
+      "avg": 56800,
+      "min": 49000,
+      "max": 64000,
+      "n": 16
+    },
+    {
+      "id": "iphone-15-pro-max-256",
+      "name": "iPhone 15 Pro Max",
+      "storage": "256 ГБ",
+      "market": 49990,
+      "avg": 51800,
+      "min": 46990,
+      "max": 54999,
+      "n": 47
+    },
+    {
+      "id": "iphone-15-pro-max-512",
+      "name": "iPhone 15 Pro Max",
+      "storage": "512 ГБ",
+      "market": 57990,
+      "avg": 59800,
+      "min": 52000,
+      "max": 68000,
+      "n": 22
+    },
+    {
+      "id": "iphone-15-pro-max-1tb",
+      "name": "iPhone 15 Pro Max",
+      "storage": "1 ТБ",
+      "market": 64990,
+      "avg": 67200,
+      "min": 58000,
+      "max": 78000,
+      "n": 12
+    },
+    {
+      "id": "iphone-16-128",
+      "name": "iPhone 16",
+      "storage": "128 ГБ",
+      "market": 47990,
+      "avg": 49200,
+      "min": 42000,
+      "max": 50990,
+      "n": 48
+    },
+    {
+      "id": "iphone-16-256",
+      "name": "iPhone 16",
+      "storage": "256 ГБ",
+      "market": 52990,
+      "avg": 54500,
+      "min": 47000,
+      "max": 60000,
+      "n": 26
+    },
+    {
+      "id": "iphone-16-plus-128",
+      "name": "iPhone 16 Plus",
+      "storage": "128 ГБ",
+      "market": 50990,
+      "avg": 52400,
+      "min": 45000,
+      "max": 58000,
+      "n": 16
+    },
+    {
+      "id": "iphone-16-plus-256",
+      "name": "iPhone 16 Plus",
+      "storage": "256 ГБ",
+      "market": 55990,
+      "avg": 57500,
+      "min": 50000,
+      "max": 64000,
+      "n": 14
+    },
+    {
+      "id": "iphone-16-pro-128",
+      "name": "iPhone 16 Pro",
+      "storage": "128 ГБ",
+      "market": 59990,
+      "avg": 58500,
+      "min": 55000,
+      "max": 59990,
+      "n": 48
+    },
+    {
+      "id": "iphone-16-pro-256",
+      "name": "iPhone 16 Pro",
+      "storage": "256 ГБ",
+      "market": 62990,
+      "avg": 64800,
+      "min": 51990,
+      "max": 84000,
+      "n": 28
+    },
+    {
+      "id": "iphone-16-pro-512",
+      "name": "iPhone 16 Pro",
+      "storage": "512 ГБ",
+      "market": 84990,
+      "avg": 86200,
+      "min": 69990,
+      "max": 88000,
+      "n": 16
+    },
+    {
+      "id": "iphone-16-pro-1tb",
+      "name": "iPhone 16 Pro",
+      "storage": "1 ТБ",
+      "market": 94990,
+      "avg": 97800,
+      "min": 85000,
+      "max": 115000,
+      "n": 10
+    },
+    {
+      "id": "iphone-16-pro-max-256",
+      "name": "iPhone 16 Pro Max",
+      "storage": "256 ГБ",
+      "market": 65990,
+      "avg": 68200,
+      "min": 62990,
+      "max": 74000,
+      "n": 48
+    },
+    {
+      "id": "iphone-16-pro-max-512",
+      "name": "iPhone 16 Pro Max",
+      "storage": "512 ГБ",
+      "market": 74990,
+      "avg": 77500,
+      "min": 68000,
+      "max": 88000,
+      "n": 20
+    },
+    {
+      "id": "iphone-16-pro-max-1tb",
+      "name": "iPhone 16 Pro Max",
+      "storage": "1 ТБ",
+      "market": 84990,
+      "avg": 87800,
+      "min": 76000,
+      "max": 100000,
+      "n": 12
+    },
+    {
+      "id": "iphone-16e-128",
+      "name": "iPhone 16e",
+      "storage": "128 ГБ",
+      "market": 45390,
+      "avg": 46800,
+      "min": 33000,
+      "max": 55390,
+      "n": 48
+    },
+    {
+      "id": "iphone-16e-256",
+      "name": "iPhone 16e",
+      "storage": "256 ГБ",
+      "market": 49990,
+      "avg": 51500,
+      "min": 42000,
+      "max": 58000,
+      "n": 20
+    },
+    {
+      "id": "iphone-17-256",
+      "name": "iPhone 17",
+      "storage": "256 ГБ",
+      "market": 66495,
+      "avg": 68900,
+      "min": 62000,
+      "max": 76390,
+      "n": 48
+    },
+    {
+      "id": "iphone-17-512",
+      "name": "iPhone 17",
+      "storage": "512 ГБ",
+      "market": 74990,
+      "avg": 77500,
+      "min": 68000,
+      "max": 88000,
+      "n": 18
+    },
+    {
+      "id": "iphone-17-pro-256",
+      "name": "iPhone 17 Pro",
+      "storage": "256 ГБ",
+      "market": 83250,
+      "avg": 86500,
+      "min": 77000,
+      "max": 95000,
+      "n": 48
+    },
+    {
+      "id": "iphone-17-pro-512",
+      "name": "iPhone 17 Pro",
+      "storage": "512 ГБ",
+      "market": 94990,
+      "avg": 98500,
+      "min": 86000,
+      "max": 112000,
+      "n": 16
+    },
+    {
+      "id": "iphone-17-pro-1tb",
+      "name": "iPhone 17 Pro",
+      "storage": "1 ТБ",
+      "market": 109990,
+      "avg": 114500,
+      "min": 98000,
+      "max": 135000,
+      "n": 10
+    },
+    {
+      "id": "iphone-17-pro-max-256",
+      "name": "iPhone 17 Pro Max",
+      "storage": "256 ГБ",
+      "market": 86000,
+      "avg": 89800,
+      "min": 80000,
+      "max": 95000,
+      "n": 48
+    },
+    {
+      "id": "iphone-17-pro-max-512",
+      "name": "iPhone 17 Pro Max",
+      "storage": "512 ГБ",
+      "market": 99990,
+      "avg": 104500,
+      "min": 90000,
+      "max": 120000,
+      "n": 16
+    },
+    {
+      "id": "iphone-17-pro-max-1tb",
+      "name": "iPhone 17 Pro Max",
+      "storage": "1 ТБ",
+      "market": 114990,
+      "avg": 119800,
+      "min": 102000,
+      "max": 140000,
+      "n": 12
+    }
+  ]
+}

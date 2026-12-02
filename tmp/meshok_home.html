@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <script type="text/javascript">
+      globalThis = window;
+    </script>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="manifest" href="/manifest.v2.json?v=2" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1"
+    />
+    <meta name="theme-color" content="#003868" />
+    <meta name="color-scheme" content="only light dark" />
+    <meta name="format-detection" content="telephone=no" />
+    <link rel="apple-touch-icon" href="/nuxt/apple-touch-icon.png" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="/nuxt/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="/nuxt/favicon-16x16.png"
+    />
+    <title>Meshok</title>
+    <script>
+      var userAgent = navigator.userAgent || '';
+      var isSafari12 =
+        /^((?!chrome|android).)*safari/i.test(userAgent) &&
+        /Version\/12\./i.test(userAgent);
+
+      // Safari 12 has a bug with object spreading and proxying so
+      // we have to disable modern mode for it
+      if (isSafari12) {
+        Object.defineProperty(window, '__vite_is_modern_browser', {
+          enumerable: true,
+          configurable: true,
+          get() {
+            return false;
+          },
+          set() {},
+        });
+      }
+    </script>
+    <link rel="modulepreload" crossorigin href="/_nuxt/entry-client-BoeEEYGx.js"><link rel="stylesheet" href="/_nuxt/entry-client-CwG0Ulqr.css"><link rel="modulepreload" crossorigin href="/_nuxt/tiptap-Cnkd_anK.js"><link rel="modulepreload" crossorigin href="/_nuxt/shared-BjMYUjAi.js">
+    <script type="module" crossorigin src="/_nuxt/index-bthxqWgm.js" integrity="sha384-b2wW8bIwVowsiO7u9uMUyu7tSXCSe+HrgjLgRiBARmH0SxQSpoDbrkEPDxqQLZqK"></script>
+    <script type="module">import'data:text/javascript,if(!import.meta.resolve)throw Error("import.meta.resolve not supported")';import.meta.url;import("_").catch(()=>1);(async function*(){})().next();window.__vite_is_modern_browser=true</script>
+    <script type="module">!function(){if(window.__vite_is_modern_browser)return;console.warn("vite: loading legacy chunks, syntax error above and the same error below should be ignored");var e=document.getElementById("vite-legacy-polyfill"),n=document.createElement("script");n.src=e.src,n.onload=function(){System.import(document.getElementById('vite-legacy-entry').getAttribute('data-src'))},document.body.appendChild(n)}();</script>
+  </head>
+  <body>
+    <script
+      type="text/javascript"
+      src="/nuxt/error-handler-3.js"
+      crossorigin
+    ></script>
+    <script
+      type="text/javascript"
+      src="/nuxt/events-replicator-2.js"
+      crossorigin
+    ></script>
+    <script type="text/javascript">
+      if ('scrollRestoration' in window.history) {
+        window.history.scrollRestoration = 'manual';
+      }
+      window.initialHeight =
+        window.visualViewport?.height || window.innerHeight;
+    </script>
+    <style id="splashstyle">
+  html {
+    overflow-y: scroll;
+  }
+
+  html.dark-mode {
+    color-scheme: dark;
+  }
+
+  .splashscreen .logo {
+    width: 100px;
+    height: 100px;
+    margin-bottom: 16px;
+
+    border-style: none;
+
+    transition: all 200ms;
+  }
+
+  .splashscreen-on .logo {
+    opacity: 1;
+  }
+
+  .splashscreen {
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 2147483647;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    box-sizing: border-box;
+
+    margin: 0;
+    padding: 16px;
+
+    font-family: sans-serif;
+    line-height: 100%;
+    text-align: center;
+
+    background: #ececec;
+
+    opacity: 1;
+    transition: 200ms all;
+    scroll-behavior: auto;
+  }
+
+  html.dark-mode .splashscreen {
+    color: #f0f0f0;
+
+    background: #1e1e1e;
+  }
+
+  .splashscreen--hidden {
+    opacity: 0;
+  }
+
+  .splashscreen .spinner {
+    width: 48px;
+    height: 48px;
+
+    opacity: 0;
+    transition: opacity 1s;
+    transition-delay: 1s;
+  }
+
+  .splashscreen-on .spinner {
+    opacity: 1;
+  }
+
+  html.dark-mode .spinner {
+    filter: contrast(0);
+  }
+</style>
+<div class="splashscreen">
+  <div>
+    <img src="/nuxt/logo-m.svg?v=4" loading="lazy" class="logo" />
+  </div>
+  <div class="spinner">
+    <img src="/nuxt/spinner.png?v=2" loading="lazy" width="48" height="48" />
+  </div>
+</div>
+<script>
+  setTimeout(function () {
+    const screen = document.querySelector('.splashscreen');
+
+    if (screen) {
+      screen.classList.add('splashscreen-on');
+    }
+  });
+
+  document.body.addEventListener('client-ready', function () {
+    const screen = document.querySelector('.splashscreen');
+    const style = document.querySelector('#splashstyle');
+
+    if (screen) {
+      screen.classList.add('splashscreen--hidden');
+    }
+
+    setTimeout(function () {
+      if (screen) {
+        screen.remove();
+      }
+
+      if (style) {
+        style.remove();
+      }
+    }, 250);
+  });
+</script>
+
+    <div id="app"></div>
+    <script type="application/json" id="__CONFIG__">
+      {"version":"1.1136.3","hostName":"meshok.net","pow":{"isEnabled":true,"complexity":15,"salt":"df24Jx"},"auth":{"providers":{"isAppleEnabled":true,"isGoogleEnabled":true},"tid":{"idRedirectUrl":"https://id.tbank.ru/auth/authorize","clientId":"tid_meshok","callbackUrl":"https://meshok.net/auth/tinkoff/callback/","stateCookieName":"tids"},"sberId":{"idRedirectUrl":"https://id-ift.sber.ru/CSAFront/oidc/sberbank_id/authorize.do","clientId":"f372162f-c384-4dff-be9e-0d52c36afc5a","callbackUrl":"https://meshok.net/auth/sber/callback/","stateCookieName":"sberids"}},"dataTestEnabled":false,"isExternalAuthEnabled":true,"axios":{"baseURL":"/api"},"payment":{"usePayKeeperFor":[],"useTbankFor":[]},"pushApi":{"publicKey":"BBXhZUE5ESaX9zYRMNFfRCRixekUROSrDWah8HNbDm-c-KT_QH9G5H0b4Sfknuw7OvpDyyueW0gbcpVHDuMWTv4"},"jivosite":{"idRu":"YnRr5XEuI4","idEn":"zAYBkejuvb","idUk":"aIDMagPj6H"},"metrika":{"id":"35663"},"meshok":{"serverUnavailable":false,"suspiciousSellerLink":"https://forum.meshok.net/search.php?keywords=%s&terms=all&fid%5B%5D=36&sc=1&sf=titleonly&sr=topics&sk=t&sd=d&st=0&ch=300&t=0","cacheableApi":"","sellingEnabled":false,"maxLotsInSection":100000},"websocket":{"hostname":"ws.meshok.net","port":0,"path":"/ws","authMode":"url"},"sse":{"hostname":"","port":0,"path":"/sse"},"livekit":{"url":"wss://live.meshok.net"},"featureFlags":{"discount":true},"publicApiUrl":"/sAPIv2","yandexMaps":{"apiKey":"ab3975c3-2389-4c74-8535-4fb28e6a92a6"},"locale":{"autoRedirectEnabled":true},"defaultAndroidStore":"google-play"}
+    </script>
+    <script type="application/json" id="__STATE__">
+      {"ssr":false}
+    </script>
+    <script nomodule>!function(){var e=document,t=e.createElement("script");if(!("noModule"in t)&&"onbeforeload"in t){var n=!1;e.addEventListener("beforeload",(function(e){if(e.target===t)n=!0;else if(!e.target.hasAttribute("nomodule")||!n)return;e.preventDefault()}),!0),t.type="module",t.src=".",e.head.appendChild(t),t.remove()}}();</script>
+    <script nomodule crossorigin id="vite-legacy-polyfill" src="/_nuxt/polyfills-legacy-D3hIAqYY.js"></script>
+    <script nomodule crossorigin id="vite-legacy-entry" data-src="/_nuxt/index-legacy-DaBRWM15.js">System.import(document.getElementById('vite-legacy-entry').getAttribute('data-src'))</script>
+  </body>
+</html>

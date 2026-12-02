@@ -1,0 +1,15 @@
+[Unit]
+Description=Vinyl Avito watcher → Telegram
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/root/vinyl-avito-watcher
+ExecStart=/root/vinyl-avito-watcher/venv/bin/python /root/vinyl-avito-watcher/bot.py
+Restart=always
+RestartSec=10
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target

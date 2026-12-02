@@ -1,0 +1,182 @@
+{
+  "source": "https://lcd-fix.ru",
+  "updated": "2026-11-25",
+  "note": "front_glass = переклейка переднего стекла (розница/частник). rear_glass = замена заднего стекла на корпусе. При паре сервис/частник в таблицу кладём частник. front_assembly_extra — доплата разборка+сборка+влагозащита к front_glass.",
+  "models": {
+    "iphone 11": {
+      "slug": "iphone11",
+      "front_glass": 2900,
+      "front_glass_service": 1900,
+      "front_assembly_extra": 1000,
+      "rear_glass": 4000,
+      "rear_glass_service": 3000
+    },
+    "iphone 11 pro": {
+      "slug": "iphone11pro",
+      "front_glass": 2500,
+      "front_assembly_extra": 1000,
+      "rear_glass": 4500,
+      "rear_glass_service": 4000
+    },
+    "iphone 11 pro max": {
+      "slug": "iphone11promax",
+      "front_glass": 3000,
+      "front_assembly_extra": 1000,
+      "rear_glass": 4500,
+      "rear_glass_service": 4000
+    },
+    "iphone 12": {
+      "slug": "iphone12",
+      "front_glass": 5500,
+      "front_glass_service": 2500,
+      "front_assembly_extra": 1000,
+      "rear_glass": 3500,
+      "rear_glass_service": 3000
+    },
+    "iphone 12 mini": {
+      "slug": "iphone12mini",
+      "front_glass": 3000,
+      "front_assembly_extra": 1000,
+      "rear_glass": 4500,
+      "rear_glass_service": 3000
+    },
+    "iphone 12 pro": {
+      "slug": "iphone12pro",
+      "front_glass": 5500,
+      "front_glass_service": 2500,
+      "front_assembly_extra": 1000,
+      "rear_glass": 4500,
+      "rear_glass_service": 3500
+    },
+    "iphone 12 pro max": {
+      "slug": "iphone12promax",
+      "front_glass": 4000,
+      "front_assembly_extra": 1000,
+      "rear_glass": 4500
+    },
+    "iphone 13": {
+      "slug": "iphone13",
+      "front_glass": 6000,
+      "front_glass_service": 3000,
+      "front_assembly_extra": 1000,
+      "rear_glass": 5500,
+      "rear_glass_service": 4000
+    },
+    "iphone 13 mini": {
+      "slug": "iphone13mini",
+      "front_glass": 6000,
+      "front_glass_service": 3000,
+      "front_assembly_extra": 1000,
+      "rear_glass": 5500,
+      "rear_glass_service": 4000
+    },
+    "iphone 13 pro": {
+      "slug": "iphone13pro",
+      "front_glass": 6500,
+      "front_glass_service": 4000,
+      "front_assembly_extra": 1000,
+      "rear_glass": 5500,
+      "rear_glass_service": 4000
+    },
+    "iphone 13 pro max": {
+      "slug": "iphone13promax",
+      "front_glass": 8000,
+      "front_glass_service": 5000,
+      "front_assembly_extra": 1000,
+      "rear_glass": 5500,
+      "rear_glass_service": 4500
+    },
+    "iphone 14": {
+      "slug": "iphone14",
+      "front_glass": 6000,
+      "front_glass_service": 3500,
+      "front_assembly_extra": 2000,
+      "rear_glass": 4500
+    },
+    "iphone 14 plus": {
+      "slug": "iphone14plus",
+      "front_glass": 6000,
+      "front_glass_service": 3500,
+      "front_assembly_extra": 2000,
+      "rear_glass": 4500
+    },
+    "iphone 14 pro": {
+      "slug": "iphone14pro",
+      "front_glass": 11000,
+      "front_glass_service": 5000,
+      "front_assembly_extra": 2000,
+      "rear_glass": 6000,
+      "rear_glass_service": 5000
+    },
+    "iphone 14 pro max": {
+      "slug": "iphone14promax",
+      "front_glass": 11000,
+      "front_glass_service": 6000,
+      "front_assembly_extra": 2000,
+      "rear_glass": 7000,
+      "rear_glass_service": 5000
+    },
+    "iphone 15": {
+      "slug": "iphone15",
+      "front_glass": 5000,
+      "front_assembly_extra": 1000,
+      "rear_glass": 5000
+    },
+    "iphone 15 plus": {
+      "slug": "iphone15plus",
+      "front_glass": 5000,
+      "front_assembly_extra": 1000,
+      "rear_glass": 5000
+    },
+    "iphone 15 pro": {
+      "slug": "iphone15pro",
+      "front_glass": 10000,
+      "front_glass_service": 6000,
+      "front_assembly_extra": 2000,
+      "rear_glass": 7000,
+      "rear_glass_service": 5500
+    },
+    "iphone 15 pro max": {
+      "slug": "iphone15promax",
+      "front_glass": 11000,
+      "front_glass_service": 7000,
+      "front_assembly_extra": 2000,
+      "rear_glass": 8000,
+      "rear_glass_service": 5000
+    },
+    "iphone 16": {
+      "slug": "iphone16",
+      "front_glass": 5000,
+      "front_assembly_extra": 2000,
+      "rear_glass": 6000
+    },
+    "iphone 16 plus": {
+      "slug": "iphone16plus",
+      "front_glass": 7000,
+      "front_assembly_extra": 2000,
+      "rear_glass": 6000
+    },
+    "iphone 16 pro": {
+      "slug": "iphone16pro",
+      "front_glass": 12000,
+      "front_glass_service": 7000,
+      "front_assembly_extra": 2000,
+      "rear_glass": 8000,
+      "rear_glass_service": 6000
+    },
+    "iphone 16 pro max": {
+      "slug": "iphone16promax",
+      "front_glass": 12000,
+      "front_glass_service": 7000,
+      "front_assembly_extra": 2000,
+      "rear_glass": 8000,
+      "rear_glass_service": 6000
+    },
+    "iphone 16e": {
+      "slug": "iphone16e",
+      "front_glass": 5000,
+      "front_assembly_extra": 2000,
+      "rear_glass": 6000
+    }
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "additionalProperties": [
+    {
+      "categoryId": 2211,
+      "name": "Состояние",
+      "propertyId": 446,
+      "values": [
+        {
+          "value": "Sealed",
+          "valueId": 447
+        }
+      ]
+    },
+    {
+      "categoryId": 2211,
+      "name": "Конверт",
+      "propertyId": 456,
+      "values": [
+        {
+          "value": "Sealed",
+          "valueId": 457
+        }
+      ]
+    }
+  ],
+  "beginDate": "2026-11-29T22:25:05.000Z",
+  "bidsCount": 0,
+  "categoryId": 13041,
+  "altCategoryId": null,
+  "city": {
+    "country": "Россия",
+    "countryId": 107,
+    "id": 59,
+    "name": "Санкт-Петербург",
+    "popularity": 255783,
+    "region": "Санкт-Петербург и область",
+    "regionId": 4925,
+    "isNameUnique": true
+  },
+  "condition": 0,
+  "availability": 0,
+  "currency": "RUB",
+  "delivery": {
+    "abroadDelivery": 2,
+    "countryPrice": 200,
+    "localDelivery": 0,
+    "localPrice": 0,
+    "soloDelivery": false,
+    "worldPrice": 0
+  },
+  "endDate": "2026-12-29T22:25:05.000Z",
+  "watchCount": 0,
+  "hitsCount": 1,
+  "id": 371415487,
+  "newId": null,
+  "pictures": [
+    {
+      "url": "/i/371415487.0.jpg?1",
+      "thumbnail": {
+        "x1": "/i/371415487.0.208x208s.jpg?1",
+        "x2": "/i/371415487.0.208x208.jpg?1"
+      },
+      "ratio": 1
+    },
+    {
+      "url": "/i/371415487.1.jpg?1",
+      "thumbnail": {
+        "x1": "/i/371415487.1.208x208s.jpg?1",
+        "x2": "/i/371415487.1.208x208.jpg?1"
+      },
+      "ratio": 1
+    }
+  ],
+  "isAntisniperEnabled": false,
+  "isEndDateExtended": false,
+  "blocked": false,
+  "banned": false,
+  "delisted": false,
+  "isBargainAvailable": false,
+  "isFeatured": false,
+  "minRating": 0,
+  "paymentMethods": [
+    "CASH",
+    "BANK",
+    "CARD",
+    "MAIL",
+    "SBP"
+  ],
+  "picsCount": 2,
+  "picsVersion": 1,
+  "price": 19900,
+  "normalizedPrice": 19900,
+  "quantity": 1,
+  "soldQuantity": 0,
+  "status": 0,
+  "seller": {
+    "displayName": "Leon_99",
+    "id": 346531,
+    "rating": 4196,
+    "isTrusted": true,
+    "hasEconomyDelivery": true,
+    "hasDiscounts": false,
+    "discountAction": null,
+    "pauseMessage": null,
+    "avatarURL": "/a/346531.120x120.jpg?7",
+    "avatarThumbnailURL": "/a/346531.120x120.jpg?7",
+    "isBanned": false,
+    "isOnHold": false,
+    "hasNewUserLimits": false
+  },
+  "startPrice": 19900,
+  "strikePrice": 0,
+  "tags": [],
+  "title": "Kunteynir (2025) Основа (2LP) Паша Техник оранжевый винил",
+  "type": "fixedPrice",
+  "markedAsBold": false,
+  "isTemporarilyBlocked": false,
+  "charityPercent": 0,
+  "hasReposts": false,
+  "isPremium": false,
+  "isSafeDealEnabled": false,
+  "isDiscountDisabled": false,
+  "ageCategory": "0"
+}

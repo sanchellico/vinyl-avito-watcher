@@ -1,0 +1,1 @@
+"""Vinyl Avito watcher package."""

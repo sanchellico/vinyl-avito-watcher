@@ -1,0 +1,164 @@
+{
+  "correlationId": "dn8iyi0ncywrhe8h3y028fgisnbe73mw",
+  "result": {
+    "lots": [
+      {
+        "additionalProperties": [
+          {
+            "categoryId": 2211,
+            "name": "Состояние",
+            "propertyId": 446,
+            "values": [
+              {
+                "value": "Near Mint",
+                "valueId": 449
+              }
+            ]
+          },
+          {
+            "categoryId": 2211,
+            "name": "Конверт",
+            "propertyId": 456,
+            "values": [
+              {
+                "value": "EX",
+                "valueId": 459
+              }
+            ]
+          }
+        ],
+        "beginDate": "2026-11-26T13:26:03.000Z",
+        "bidsCount": 0,
+        "categoryId": 13041,
+        "altCategoryId": null,
+        "city": {
+          "country": "Россия",
+          "countryId": 107,
+          "id": 7,
+          "name": "Владивосток",
+          "popularity": 15181,
+          "region": "Приморский край",
+          "regionId": 4734,
+          "isNameUnique": true
+        },
+        "condition": 1,
+        "availability": 0,
+        "currency": "RUB",
+        "delivery": {
+          "abroadDelivery": 2,
+          "countryPrice": 500,
+          "localDelivery": 1,
+          "localPrice": 0,
+          "soloDelivery": false,
+          "worldPrice": 0
+        },
+        "endDate": "2026-12-26T13:26:03.000Z",
+        "watchCount": 1,
+        "hitsCount": 0,
+        "id": 348992514,
+        "newId": null,
+        "pictures": [
+          {
+            "url": "/i/348992514.0.jpg?1",
+            "thumbnail": {
+              "x1": "/i/348992514.0.208x208s.jpg?1",
+              "x2": "/i/348992514.0.208x208.jpg?1"
+            },
+            "ratio": 1.3278
+          },
+          {
+            "url": "/i/348992514.1.jpg?1",
+            "thumbnail": {
+              "x1": "/i/348992514.1.208x208s.jpg?1",
+              "x2": "/i/348992514.1.208x208.jpg?1"
+            },
+            "ratio": 1.3278
+          }
+        ],
+        "isAntisniperEnabled": true,
+        "isEndDateExtended": false,
+        "blocked": false,
+        "banned": false,
+        "delisted": false,
+        "isBargainAvailable": false,
+        "isFeatured": false,
+        "minRating": 0,
+        "paymentMethods": [
+          "CASH",
+          "CARD"
+        ],
+        "picsCount": 2,
+        "picsVersion": 1,
+        "price": 3495,
+        "normalizedPrice": 3495,
+        "quantity": 1,
+        "soldQuantity": 0,
+        "status": 0,
+        "seller": {
+          "displayName": "Evgen1959",
+          "id": 1997400,
+          "rating": 242,
+          "isTrusted": true,
+          "hasEconomyDelivery": false,
+          "hasDiscounts": false,
+          "discountAction": null,
+          "pauseMessage": null,
+          "avatarURL": "/a/1997400.120x120.jpg?1",
+          "avatarThumbnailURL": "/a/1997400.120x120.jpg?1",
+          "isBanned": false,
+          "isOnHold": false,
+          "hasNewUserLimits": false
+        },
+        "startPrice": 3495,
+        "strikePrice": 0,
+        "tags": [
+          "obi",
+          "japan lp",
+          "japan cd",
+          "japan press",
+          "metallica",
+          "rock music",
+          "hard and heavy",
+          "культура и искусство",
+          "original",
+          "uriah heep",
+          "motorhead",
+          "metal",
+          "hard rock",
+          "редкость",
+          "оригинал",
+          "lp record",
+          "enka",
+          "kayoku",
+          "японская эстрада",
+          "япония",
+          "тарантино",
+          "культ",
+          "japan press"
+        ],
+        "title": "БИЙИ / BIYI - LA MAQUINA DEL TEMPO - ES LP 1998 PINK FLOYD SPACE ТАЙНА ТРЕТЬЕЙ ПЛАНЕТЫ",
+        "type": "fixedPrice",
+        "markedAsBold": false,
+        "isTemporarilyBlocked": false,
+        "charityPercent": 0,
+        "hasReposts": false,
+        "isPremium": false,
+        "isSafeDealEnabled": false,
+        "isDiscountDisabled": false,
+        "ageCategory": "0"
+      }
+    ],
+    "foundByDescription": [],
+    "suggest": {
+      "text": null,
+      "words": [],
+      "categories": [],
+      "queries": []
+    },
+    "lastSortValues": [
+      3,
+      1795699563000,
+      "348992514"
+    ]
+  }
+}

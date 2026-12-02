@@ -1,0 +1,1786 @@
+{
+  "correlationId": "dn8iyhnw1chg7fdszdqbxvjcrui9r94b",
+  "result": {
+    "lots": [
+      {
+        "additionalProperties": [],
+        "beginDate": "2026-11-30T11:55:31.000Z",
+        "bidsCount": 0,
+        "categoryId": 15501,
+        "altCategoryId": null,
+        "city": {
+          "country": "Россия",
+          "countryId": 107,
+          "id": 16613,
+          "name": "Донецк",
+          "popularity": 1786,
+          "region": "ДНР",
+          "regionId": 15789586,
+          "isNameUnique": false
+        },
+        "condition": 2,
+        "availability": 0,
+        "currency": "RUB",
+        "delivery": {
+          "abroadDelivery": 1,
+          "countryPrice": 0,
+          "localDelivery": 2,
+          "localPrice": 0,
+          "soloDelivery": false,
+          "worldPrice": 0
+        },
+        "endDate": "2026-12-03T11:55:31.000Z",
+        "watchCount": 9,
+        "hitsCount": 0,
+        "id": 343177086,
+        "newId": null,
+        "pictures": [
+          {
+            "url": "/i/343177086.0.jpg?1",
+            "thumbnail": {
+              "x1": "/i/343177086.0.208x208s.jpg?1",
+              "x2": "/i/343177086.0.208x208.jpg?1"
+            },
+            "ratio": 1.23979
+          },
+          {
+            "url": "/i/343177086.1.jpg?1",
+            "thumbnail": {
+              "x1": "/i/343177086.1.208x208s.jpg?1",
+              "x2": "/i/343177086.1.208x208.jpg?1"
+            },
+            "ratio": 1.67047
+          },
+          {
+            "url": "/i/343177086.2.jpg?1",
+            "thumbnail": {
+              "x1": "/i/343177086.2.208x208s.jpg?1",
+              "x2": "/i/343177086.2.208x208.jpg?1"
+            },
+            "ratio": 1.24726
+          },
+          {
+            "url": "/i/343177086.3.jpg?1",
+            "thumbnail": {
+              "x1": "/i/343177086.3.208x208s.jpg?1",
+              "x2": "/i/343177086.3.208x208.jpg?1"
+            },
+            "ratio": 1.37021
+          },
+          {
+            "url": "/i/343177086.4.jpg?1",
+            "thumbnail": {
+              "x1": "/i/343177086.4.208x208s.jpg?1",
+              "x2": "/i/343177086.4.208x208.jpg?1"
+            },
+            "ratio": 0.69913
+          },
+          {
+            "url": "/i/343177086.5.jpg?1",
+            "thumbnail": {
+              "x1": "/i/343177086.5.208x208s.jpg?1",
+              "x2": "/i/343177086.5.208x208.jpg?1"
+            },
+            "ratio": 0.72285
+          },
+          {
+            "url": "/i/343177086.6.jpg?1",
+            "thumbnail": {
+              "x1": "/i/343177086.6.208x208s.jpg?1",
+              "x2": "/i/343177086.6.208x208.jpg?1"
+            },
+            "ratio": 1.56735
+          }
+        ],
+        "isAntisniperEnabled": true,
+        "isEndDateExtended": false,
+        "blocked": false,
+        "banned": false,
+        "delisted": false,
+        "isBargainAvailable": false,
+        "isFeatured": false,
+        "minRating": 0,
+        "paymentMethods": [
+          "BANK",
+          "CARD"
+        ],
+        "picsCount": 7,
+        "picsVersion": 1,
+        "price": 2100,
+        "normalizedPrice": 2100,
+        "quantity": 1,
+        "soldQuantity": 0,
+        "status": 0,
+        "seller": {
+          "displayName": "special.antikvar",
+          "id": 1995604,
+          "rating": 450,
+          "isTrusted": true,
+          "hasEconomyDelivery": false,
+          "hasDiscounts": false,
+          "discountAction": null,
+          "pauseMessage": null,
+          "avatarURL": "/a/1995604.120x120.jpg?1",
+          "avatarThumbnailURL": "/a/1995604.120x120.jpg?1",
+          "isBanned": false,
+          "isOnHold": false,
+          "hasNewUserLimits": false
+        },
+        "startPrice": 2100,
+        "strikePrice": 2700,
+        "tags": [],
+        "title": "Головка с Иглой ГЗМ 105МД.",
+        "type": "auction",
+        "markedAsBold": false,
+        "isTemporarilyBlocked": false,
+        "charityPercent": 0,
+        "hasReposts": false,
+        "isPremium": false,
+        "isSafeDealEnabled": false,
+        "isDiscountDisabled": false,
+        "ageCategory": "0"
+      },
+      {
+        "additionalProperties": [],
+        "beginDate": "2026-11-30T11:49:52.000Z",
+        "bidsCount": 0,
+        "categoryId": 419,
+        "altCategoryId": null,
+        "city": {
+          "country": "Россия",
+          "countryId": 107,
+          "id": 25,
+          "name": "Красноярск",
+          "popularity": 23650,
+          "region": "Красноярский край",
+          "regionId": 4105,
+          "isNameUnique": true
+        },
+        "condition": 1,
+        "availability": 0,
+        "currency": "RUB",
+        "delivery": {
+          "abroadDelivery": 1,
+          "countryPrice": 0,
+          "localDelivery": 0,
+          "localPrice": 0,
+          "soloDelivery": false,
+          "worldPrice": 0
+        },
+        "endDate": "2026-12-30T11:49:52.000Z",
+        "watchCount": 2,
+        "hitsCount": 0,
+        "id": 291108936,
+        "newId": null,
+        "pictures": [
+          {
+            "url": "/i/291108936.0.jpg?2",
+            "thumbnail": {
+              "x1": "/i/291108936.0.208x208s.jpg?2",
+              "x2": "/i/291108936.0.208x208.jpg?2"
+            },
+            "ratio": 1.33333
+          },
+          {
+            "url": "/i/291108936.1.jpg?2",
+            "thumbnail": {
+              "x1": "/i/291108936.1.208x208s.jpg?2",
+              "x2": "/i/291108936.1.208x208.jpg?2"
+            },
+            "ratio": 1.33333
+          },
+          {
+            "url": "/i/291108936.2.jpg?2",
+            "thumbnail": {
+              "x1": "/i/291108936.2.208x208s.jpg?2",
+              "x2": "/i/291108936.2.208x208.jpg?2"
+            },
+            "ratio": 1.33333
+          },
+          {
+            "url": "/i/291108936.3.jpg?2",
+            "thumbnail": {
+              "x1": "/i/291108936.3.208x208s.jpg?2",
+              "x2": "/i/291108936.3.208x208.jpg?2"
+            },
+            "ratio": 1.33333
+          },
+          {
+            "url": "/i/291108936.4.jpg?2",
+            "thumbnail": {
+              "x1": "/i/291108936.4.208x208s.jpg?2",
+              "x2": "/i/291108936.4.208x208.jpg?2"
+            },
+            "ratio": 1.33333
+          },
+          {
+            "url": "/i/291108936.5.jpg?2",
+            "thumbnail": {
+              "x1": "/i/291108936.5.208x208s.jpg?2",
+              "x2": "/i/291108936.5.208x208.jpg?2"
+            },
+            "ratio": 1.33333
+          },
+          {
+            "url": "/i/291108936.6.jpg?2",
+            "thumbnail": {
+              "x1": "/i/291108936.6.208x208s.jpg?2",
+              "x2": "/i/291108936.6.208x208.jpg?2"
+            },
+            "ratio": 1.33333
+          },
+          {
+            "url": "/i/291108936.7.jpg?2",
+            "thumbnail": {
+              "x1": "/i/291108936.7.208x208s.jpg?2",
+              "x2": "/i/291108936.7.208x208.jpg?2"
+            },
+            "ratio": 1.33333
+          }
+        ],
+        "isAntisniperEnabled": false,
+        "isEndDateExtended": false,
+        "blocked": false,
+        "banned": false,
+        "delisted": false,
+        "isBargainAvailable": false,
+        "isFeatured": false,
+        "minRating": 0,
+        "paymentMethods": [
+          "CASH",
+          "CARD",
+          "MAIL"
+        ],
+        "picsCount": 8,
+        "picsVersion": 2,
+        "price": 1000,
+        "normalizedPrice": 1000,
+        "quantity": 1,
+        "soldQuantity": 0,
+        "status": 0,
+        "seller": {
+          "displayName": "ms.yulya",
+          "id": 647302,
+          "rating": 5453,
+          "isTrusted": true,
+          "hasEconomyDelivery": true,
+          "hasDiscounts": false,
+          "discountAction": null,
+          "pauseMessage": null,
+          "avatarURL": "/a/647302.120x120.jpg?6",
+          "avatarThumbnailURL": "/a/647302.120x120.jpg?6",
+          "isBanned": false,
+          "isOnHold": false,
+          "hasNewUserLimits": false
+        },
+        "startPrice": 1000,
+        "strikePrice": 0,
+        "tags": [
+          "япония",
+          "япония",
+          "реклама",
+          "касетник",
+          "кассетный магнитофон",
+          "редкий",
+          "редкость",
+          "рекламный проспект",
+          "рекламный буклет",
+          "диктофон плеер",
+          "диктофон",
+          "jvc"
+        ],
+        "title": "VIKTOR  РЕКЛАМНЫЙ ПРОСПЕКТ . ЯПОНИЯ .",
+        "type": "fixedPrice",
+        "markedAsBold": false,
+        "isTemporarilyBlocked": false,
+        "charityPercent": 0,
+        "hasReposts": false,
+        "isPremium": false,
+        "isSafeDealEnabled": false,
+        "isDiscountDisabled": false,
+        "ageCategory": "0"
+      },
+      {
+        "additionalProperties": [
+          {
+            "categoryId": 85,
+            "name": "Тип привода",
+            "propertyId": 481,
+            "values": [
+              {
+                "value": "Роликовый",
+                "valueId": 494
+              }
+            ]
+          },
+          {
+            "categoryId": 85,
+            "name": "Автомат",
+            "propertyId": 482,
+            "values": [
+              {
+                "value": "Автостоп",
+                "valueId": 495
+              }
+            ]
+          },
+          {
+            "categoryId": 85,
+            "name": "Переключение скоростей",
+            "propertyId": 483,
+            "values": [
+              {
+                "value": "Ручное",
+                "valueId": 498
+              }
+            ]
+          },
+          {
+            "categoryId": 85,
+            "name": "Поддержка скорости 78 оборотов",
+            "propertyId": 484,
+            "values": [
+              {
+                "value": "Есть",
+                "valueId": 500
+              }
+            ]
+          },
+          {
+            "categoryId": 85,
+            "name": "Картридж в комплекте",
+            "propertyId": 485,
+            "values": [
+              {
+                "value": true,
+                "valueId": 485
+              }
+            ]
+          },
+          {
+            "categoryId": 85,
+            "name": "Крышка",
+            "propertyId": 487,
+            "values": [
+              {
+                "value": true,
+                "valueId": 487
+              }
+            ]
+          },
+          {
+            "categoryId": 85,
+            "name": "Форма тонарма",
+            "propertyId": 488,
+            "values": [
+              {
+                "value": "Прямая",
+                "valueId": 503
+              }
+            ]
+          }
+        ],
+        "beginDate": "2026-11-30T11:49:38.000Z",
+        "bidsCount": 0,
+        "categoryId": 85,
+        "altCategoryId": null,
+        "city": {
+          "country": "Россия",
+          "countryId": 107,
+          "id": 6229,
+          "name": "Киров",
+          "popularity": 11502,
+          "region": "Кировская обл.",
+          "regionId": 3952,
+          "isNameUnique": false
+        },
+        "condition": 1,
+        "availability": 0,
+        "currency": "RUB",
+        "delivery": {
+          "abroadDelivery": 1,
+          "countryPrice": 250,
+          "localDelivery": 0,
+          "localPrice": 0,
+          "soloDelivery": false,
+          "worldPrice": 0
+        },
+        "endDate": "2026-12-21T11:49:38.000Z",
+        "watchCount": 0,
+        "hitsCount": 0,
+        "id": 368791960,
+        "newId": null,
+        "pictures": [
+          {
+            "url": "/i/368791960.0.jpg?2",
+            "thumbnail": {
+              "x1": "/i/368791960.0.208x208s.jpg?2",
+              "x2": "/i/368791960.0.208x208.jpg?2"
+            },
+            "ratio": 2.16949
+          },
+          {
+            "url": "/i/368791960.1.jpg?2",
+            "thumbnail": {
+              "x1": "/i/368791960.1.208x208s.jpg?2",
+              "x2": "/i/368791960.1.208x208.jpg?2"
+            },
+            "ratio": 1.08142
+          },
+          {
+            "url": "/i/368791960.2.jpg?2",
+            "thumbnail": {
+              "x1": "/i/368791960.2.208x208s.jpg?2",
+              "x2": "/i/368791960.2.208x208.jpg?2"
+            },
+            "ratio": 1.58678
+          },
+          {
+            "url": "/i/368791960.3.jpg?2",
+            "thumbnail": {
+              "x1": "/i/368791960.3.208x208s.jpg?2",
+              "x2": "/i/368791960.3.208x208.jpg?2"
+            },
+            "ratio": 1.25696
+          },
+          {
+            "url": "/i/368791960.4.jpg?2",
+            "thumbnail": {
+              "x1": "/i/368791960.4.208x208s.jpg?2",
+              "x2": "/i/368791960.4.208x208.jpg?2"
+            },
+            "ratio": 1.68145
+          },
+          {
+            "url": "/i/368791960.5.jpg?2",
+            "thumbnail": {
+              "x1": "/i/368791960.5.208x208s.jpg?2",
+              "x2": "/i/368791960.5.208x208.jpg?2"
+            },
+            "ratio": 1.5223
+          },
+          {
+            "url": "/i/368791960.6.jpg?2",
+            "thumbnail": {
+              "x1": "/i/368791960.6.208x208s.jpg?2",
+              "x2": "/i/368791960.6.208x208.jpg?2"
+            },
+            "ratio": 0.772135
+          },
+          {
+            "url": "/i/368791960.7.jpg?2",
+            "thumbnail": {
+              "x1": "/i/368791960.7.208x208s.jpg?2",
+              "x2": "/i/368791960.7.208x208.jpg?2"
+            },
+            "ratio": 0.858283
+          }
+        ],
+        "isAntisniperEnabled": false,
+        "isEndDateExtended": false,
+        "blocked": false,
+        "banned": false,
+        "delisted": false,
+        "isBargainAvailable": false,
+        "isFeatured": false,
+        "minRating": 0,
+        "paymentMethods": [
+          "CASH",
+          "BANK",
+          "CARD",
+          "SBP"
+        ],
+        "picsCount": 8,
+        "picsVersion": 2,
+        "price": 6745,
+        "normalizedPrice": 6745,
+        "quantity": 1,
+        "soldQuantity": 0,
+        "status": 0,
+        "seller": {
+          "displayName": "Alisa_F15",
+          "id": 376815,
+          "rating": 1329,
+          "isTrusted": true,
+          "hasEconomyDelivery": false,
+          "hasDiscounts": false,
+          "discountAction": null,
+          "pauseMessage": null,
+          "avatarURL": "/a/376815.120x120.jpg?16",
+          "avatarThumbnailURL": "/a/376815.120x120.jpg?16",
+          "isBanned": false,
+          "isOnHold": false,
+          "hasNewUserLimits": false
+        },
+        "startPrice": 6745,
+        "strikePrice": 0,
+        "tags": [
+          "ссср",
+          "винтаж",
+          "вертушка",
+          "ретро",
+          "аудио аппаратура",
+          "виниловые пластинки",
+          "электрофон",
+          "музыка",
+          "проигрыватель винила",
+          "стерео",
+          "коллекционирование",
+          "винил",
+          "советский винтаж",
+          "вертак",
+          "электроника ссср",
+          "радиотехника"
+        ],
+        "title": "Аккорд 201 стерео + колонки",
+        "type": "auction",
+        "markedAsBold": false,
+        "isTemporarilyBlocked": false,
+        "charityPercent": 0,
+        "hasReposts": false,
+        "isPremium": false,
+        "isSafeDealEnabled": false,
+        "isDiscountDisabled": false,
+        "ageCategory": "0"
+      },
+      {
+        "additionalProperties": [],
+        "beginDate": "2026-11-30T11:49:02.000Z",
+        "bidsCount": 0,
+        "categoryId": 13291,
+        "altCategoryId": null,
+        "city": {
+          "country": "Россия",
+          "countryId": 107,
+          "id": 78,
+          "name": "Челябинск",
+          "popularity": 29352,
+          "region": "Челябинская обл.",
+          "regionId": 5507,
+          "isNameUnique": true
+        },
+        "condition": 1,
+        "availability": 0,
+        "currency": "RUB",
+        "delivery": {
+          "abroadDelivery": 2,
+          "countryPrice": 300,
+          "localDelivery": 0,
+          "localPrice": 0,
+          "soloDelivery": false,
+          "worldPrice": 0
+        },
+        "endDate": "2026-12-07T11:49:02.000Z",
+        "watchCount": 1,
+        "hitsCount": 0,
+        "id": 362874123,
+        "newId": null,
+        "pictures": [
+          {
+            "url": "/i/362874123.0.jpg",
+            "thumbnail": {
+              "x1": "/i/362874123.0.208x208s.jpg",
+              "x2": "/i/362874123.0.208x208.jpg"
+            },
+            "ratio": 1.33333
+          },
+          {
+            "url": "/i/362874123.1.jpg",
+            "thumbnail": {
+              "x1": "/i/362874123.1.208x208s.jpg",
+              "x2": "/i/362874123.1.208x208.jpg"
+            },
+            "ratio": 1.33333
+          },
+          {
+            "url": "/i/362874123.2.jpg",
+            "thumbnail": {
+              "x1": "/i/362874123.2.208x208s.jpg",
+              "x2": "/i/362874123.2.208x208.jpg"
+            },
+            "ratio": 1.33333
+          },
+          {
+            "url": "/i/362874123.3.jpg",
+            "thumbnail": {
+              "x1": "/i/362874123.3.208x208s.jpg",
+              "x2": "/i/362874123.3.208x208.jpg"
+            },
+            "ratio": 1.33333
+          },
+          {
+            "url": "/i/362874123.4.jpg",
+            "thumbnail": {
+              "x1": "/i/362874123.4.208x208s.jpg",
+              "x2": "/i/362874123.4.208x208.jpg"
+            },
+            "ratio": 1.33333
+          },
+          {
+            "url": "/i/362874123.5.jpg",
+            "thumbnail": {
+              "x1": "/i/362874123.5.208x208s.jpg",
+              "x2": "/i/362874123.5.208x208.jpg"
+            },
+            "ratio": 1.33333
+          }
+        ],
+        "isAntisniperEnabled": false,
+        "isEndDateExtended": false,
+        "blocked": false,
+        "banned": false,
+        "delisted": false,
+        "isBargainAvailable": false,
+        "isFeatured": false,
+        "minRating": 0,
+        "paymentMethods": [
+          "CASH",
+          "BANK",
+          "CARD",
+          "YANDEX",
+          "WEBMONEY",
+          "CONTACT",
+          "TERMINAL",
+          "MAIL"
+        ],
+        "picsCount": 6,
+        "picsVersion": 0,
+        "price": 790,
+        "normalizedPrice": 790,
+        "quantity": 1,
+        "soldQuantity": 0,
+        "status": 0,
+        "seller": {
+          "displayName": "КАСЛ.ЗАВ.",
+          "id": 351567,
+          "rating": 6203,
+          "isTrusted": true,
+          "hasEconomyDelivery": true,
+          "hasDiscounts": false,
+          "discountAction": null,
+          "pauseMessage": null,
+          "avatarURL": "/a/351567.120x120.jpg?13",
+          "avatarThumbnailURL": "/a/351567.120x120.jpg?13",
+          "isBanned": false,
+          "isOnHold": false,
+          "hasNewUserLimits": false
+        },
+        "startPrice": 790,
+        "strikePrice": 990,
+        "tags": [
+          "чайковский",
+          "редкость",
+          "винил",
+          "ссср",
+          "грампластинка",
+          "классическая музыка",
+          "мелодия",
+          "виниловые пластинки",
+          "винил",
+          "lp vinyl",
+          "коллекционирование",
+          "vinyl",
+          "грампластинки",
+          "бах",
+          "комплект",
+          "виниловая пластинка",
+          "владимир высоцкий",
+          "владимир высоцкий",
+          "высоцкий",
+          "бардовская песня",
+          "юрий лоза",
+          "авторская песня",
+          "юрий антонов"
+        ],
+        "title": "Виниловая пластинка Deep Purple. Дом голубого света. Винил СССР (19769)",
+        "type": "auction",
+        "markedAsBold": false,
+        "isTemporarilyBlocked": false,
+        "charityPercent": 0,
+        "hasReposts": false,
+        "isPremium": false,
+        "isSafeDealEnabled": false,
+        "isDiscountDisabled": false,
+        "ageCategory": "0"
+      },
+      {
+        "additionalProperties": [
+          {
+            "categoryId": 13835,
+            "name": "Тип",
+            "propertyId": 1395,
+            "values": [
+              {
+                "value": "Подставка",
+                "valueId": 1397
+              }
+            ]
+          },
+          {
+            "categoryId": 13835,
+            "name": "Назначение",
+            "propertyId": 1399,
+            "values": [
+              {
+                "value": "AV-компонеты",
+                "valueId": 1400
+              }
+            ]
+          }
+        ],
+        "beginDate": "2026-11-30T11:43:37.000Z",
+        "bidsCount": 0,
+        "categoryId": 13835,
+        "altCategoryId": null,
+        "city": {
+          "country": "Россия",
+          "countryId": 107,
+          "id": 24,
+          "name": "Краснодар",
+          "popularity": 47984,
+          "region": "Краснодарский край",
+          "regionId": 4052,
+          "isNameUnique": true
+        },
+        "condition": 1,
+        "availability": 0,
+        "currency": "RUB",
+        "delivery": {
+          "abroadDelivery": 2,
+          "countryPrice": 700,
+          "localDelivery": 0,
+          "localPrice": 0,
+          "soloDelivery": false,
+          "worldPrice": 1000
+        },
+        "endDate": "2026-12-30T11:43:37.000Z",
+        "watchCount": 0,
+        "hitsCount": 0,
+        "id": 371442686,
+        "newId": null,
+        "pictures": [
+          {
+            "url": "/i/371442686.0.jpg?1",
+            "thumbnail": {
+              "x1": "/i/371442686.0.208x208s.jpg?1",
+              "x2": "/i/371442686.0.208x208.jpg?1"
+            },
+            "ratio": 1.33333
+          },
+          {
+            "url": "/i/371442686.1.jpg?1",
+            "thumbnail": {
+              "x1": "/i/371442686.1.208x208s.jpg?1",
+              "x2": "/i/371442686.1.208x208.jpg?1"
+            },
+            "ratio": 1.67518
+          },
+          {
+            "url": "/i/371442686.2.jpg?1",
+            "thumbnail": {
+              "x1": "/i/371442686.2.208x208s.jpg?1",
+              "x2": "/i/371442686.2.208x208.jpg?1"
+            },
+            "ratio": 1.33333
+          }
+        ],
+        "isAntisniperEnabled": false,
+        "isEndDateExtended": false,
+        "blocked": false,
+        "banned": false,
+        "delisted": false,
+        "isBargainAvailable": true,
+        "isFeatured": false,
+        "minRating": 0,
+        "paymentMethods": [
+          "CASH",
+          "BANK",
+          "CARD"
+        ],
+        "picsCount": 3,
+        "picsVersion": 1,
+        "price": 10000,
+        "normalizedPrice": 10000,
+        "quantity": 1,
+        "soldQuantity": 0,
+        "status": 0,
+        "seller": {
+          "displayName": "AntonAnatolievich",
+          "id": 544358,
+          "rating": 355,
+          "isTrusted": true,
+          "hasEconomyDelivery": true,
+          "hasDiscounts": false,
+          "discountAction": null,
+          "pauseMessage": null,
+          "avatarURL": "/a/544358.120x120.jpg?7",
+          "avatarThumbnailURL": "/a/544358.120x120.jpg?7",
+          "isBanned": false,
+          "isOnHold": false,
+          "hasNewUserLimits": false
+        },
+        "startPrice": 10000,
+        "strikePrice": 0,
+        "tags": [
+          "стойки для акустики",
+          "акустические системы",
+          "аудио аппаратура",
+          "hi-fi",
+          "стойка для акустики",
+          "стойка под колонку",
+          "hi fi",
+          "колонки",
+          "динамики",
+          "усилитель мощности",
+          "проигрыватель винила",
+          "проигрыватель дисков"
+        ],
+        "title": "Подставки Массив Дуба Hand Made Под Акустику Усилитель Межблочные Кабели Проигрыватель Винила CD DVD",
+        "type": "fixedPrice",
+        "markedAsBold": false,
+        "isTemporarilyBlocked": false,
+        "charityPercent": 0,
+        "hasReposts": false,
+        "isPremium": false,
+        "isSafeDealEnabled": false,
+        "isDiscountDisabled": false,
+        "ageCategory": "0"
+      },
+      {
+        "additionalProperties": [],
+        "beginDate": "2026-11-30T11:41:55.000Z",
+        "bidsCount": 0,
+        "categoryId": 2241,
+        "altCategoryId": null,
+        "city": {
+          "country": "Россия",
+          "countryId": 107,
+          "id": 78,
+          "name": "Челябинск",
+          "popularity": 29352,
+          "region": "Челябинская обл.",
+          "regionId": 5507,
+          "isNameUnique": true
+        },
+        "condition": 1,
+        "availability": 0,
+        "currency": "RUB",
+        "delivery": {
+          "abroadDelivery": 1,
+          "countryPrice": 300,
+          "localDelivery": 0,
+          "localPrice": 0,
+          "soloDelivery": false,
+          "worldPrice": 0
+        },
+        "endDate": "2026-12-07T11:41:55.000Z",
+        "watchCount": 0,
+        "hitsCount": 0,
+        "id": 363609048,
+        "newId": null,
+        "pictures": [
+          {
+            "url": "/i/363609048.0.jpg",
+            "thumbnail": {
+              "x1": "/i/363609048.0.208x208s.jpg",
+              "x2": "/i/363609048.0.208x208.jpg"
+            },
+            "ratio": 1.33333
+          },
+          {
+            "url": "/i/363609048.1.jpg",
+            "thumbnail": {
+              "x1": "/i/363609048.1.208x208s.jpg",
+              "x2": "/i/363609048.1.208x208.jpg"
+            },
+            "ratio": 1.33333
+          },
+          {
+            "url": "/i/363609048.2.jpg",
+            "thumbnail": {
+              "x1": "/i/363609048.2.208x208s.jpg",
+              "x2": "/i/363609048.2.208x208.jpg"
+            },
+            "ratio": 1.33333
+          },
+          {
+            "url": "/i/363609048.3.jpg",
+            "thumbnail": {
+              "x1": "/i/363609048.3.208x208s.jpg",
+              "x2": "/i/363609048.3.208x208.jpg"
+            },
+            "ratio": 1.33333
+          },
+          {
+            "url": "/i/363609048.4.jpg",
+            "thumbnail": {
+              "x1": "/i/363609048.4.208x208s.jpg",
+              "x2": "/i/363609048.4.208x208.jpg"
+            },
+            "ratio": 1.33333
+          },
+          {
+            "url": "/i/363609048.5.jpg",
+            "thumbnail": {
+              "x1": "/i/363609048.5.208x208s.jpg",
+              "x2": "/i/363609048.5.208x208.jpg"
+            },
+            "ratio": 1.33333
+          }
+        ],
+        "isAntisniperEnabled": false,
+        "isEndDateExtended": false,
+        "blocked": false,
+        "banned": false,
+        "delisted": false,
+        "isBargainAvailable": false,
+        "isFeatured": false,
+        "minRating": 0,
+        "paymentMethods": [
+          "CASH",
+          "BANK",
+          "CARD",
+          "YANDEX",
+          "WEBMONEY",
+          "CONTACT",
+          "TERMINAL",
+          "MAIL"
+        ],
+        "picsCount": 6,
+        "picsVersion": 0,
+        "price": 99,
+        "normalizedPrice": 99,
+        "quantity": 1,
+        "soldQuantity": 0,
+        "status": 0,
+        "seller": {
+          "displayName": "КАСЛ.ЗАВ.",
+          "id": 351567,
+          "rating": 6203,
+          "isTrusted": true,
+          "hasEconomyDelivery": true,
+          "hasDiscounts": false,
+          "discountAction": null,
+          "pauseMessage": null,
+          "avatarURL": "/a/351567.120x120.jpg?13",
+          "avatarThumbnailURL": "/a/351567.120x120.jpg?13",
+          "isBanned": false,
+          "isOnHold": false,
+          "hasNewUserLimits": false
+        },
+        "startPrice": 99,
+        "strikePrice": 150,
+        "tags": [
+          "чайковский",
+          "редкость",
+          "винил",
+          "ссср",
+          "грампластинка",
+          "классическая музыка",
+          "мелодия",
+          "виниловые пластинки",
+          "романсы",
+          "винил",
+          "lp",
+          "lp vinyl",
+          "коллекционирование",
+          "vinyl",
+          "грампластинки",
+          "бах",
+          "комплект",
+          "виниловая пластинка",
+          "орган",
+          "lp record",
+          "фортепиано",
+          "рихтер",
+          "толстой"
+        ],
+        "title": "Виниловая Пластинка Путешествие. Винил СССР (21104)",
+        "type": "auction",
+        "markedAsBold": false,
+        "isTemporarilyBlocked": false,
+        "charityPercent": 0,
+        "hasReposts": false,
+        "isPremium": false,
+        "isSafeDealEnabled": false,
+        "isDiscountDisabled": false,
+        "ageCategory": "0"
+      },
+      {
+        "additionalProperties": [
+          {
+            "categoryId": 2211,
+            "name": "Состояние",
+            "propertyId": 446,
+            "values": [
+              {
+                "value": "Mint",
+                "valueId": 448
+              }
+            ]
+          },
+          {
+            "categoryId": 2211,
+            "name": "Конверт",
+            "propertyId": 456,
+            "values": [
+              {
+                "value": "Mint",
+                "valueId": 458
+              }
+            ]
+          }
+        ],
+        "beginDate": "2026-11-30T11:39:25.000Z",
+        "bidsCount": 0,
+        "categoryId": 2230,
+        "altCategoryId": null,
+        "city": {
+          "country": "Россия",
+          "countryId": 107,
+          "id": 44,
+          "name": "Новосибирск",
+          "popularity": 44830,
+          "region": "Новосибирская обл.",
+          "regionId": 4528,
+          "isNameUnique": true
+        },
+        "condition": 1,
+        "availability": 0,
+        "currency": "RUB",
+        "delivery": {
+          "abroadDelivery": 1,
+          "countryPrice": 500,
+          "localDelivery": 0,
+          "localPrice": 0,
+          "soloDelivery": false,
+          "worldPrice": 0
+        },
+        "endDate": "2026-12-30T11:39:25.000Z",
+        "watchCount": 0,
+        "hitsCount": 0,
+        "id": 355281444,
+        "newId": null,
+        "pictures": [
+          {
+            "url": "/i/355281444.0.jpg",
+            "thumbnail": {
+              "x1": "/i/355281444.0.208x208s.jpg",
+              "x2": "/i/355281444.0.208x208.jpg"
+            },
+            "ratio": 1.77778
+          },
+          {
+            "url": "/i/355281444.1.jpg",
+            "thumbnail": {
+              "x1": "/i/355281444.1.208x208s.jpg",
+              "x2": "/i/355281444.1.208x208.jpg"
+            },
+            "ratio": 0.5625
+          },
+          {
+            "url": "/i/355281444.2.jpg",
+            "thumbnail": {
+              "x1": "/i/355281444.2.208x208s.jpg",
+              "x2": "/i/355281444.2.208x208.jpg"
+            },
+            "ratio": 1.77778
+          },
+          {
+            "url": "/i/355281444.3.jpg",
+            "thumbnail": {
+              "x1": "/i/355281444.3.208x208s.jpg",
+              "x2": "/i/355281444.3.208x208.jpg"
+            },
+            "ratio": 0.5625
+          },
+          {
+            "url": "/i/355281444.4.jpg",
+            "thumbnail": {
+              "x1": "/i/355281444.4.208x208s.jpg",
+              "x2": "/i/355281444.4.208x208.jpg"
+            },
+            "ratio": 1.77778
+          },
+          {
+            "url": "/i/355281444.5.jpg",
+            "thumbnail": {
+              "x1": "/i/355281444.5.208x208s.jpg",
+              "x2": "/i/355281444.5.208x208.jpg"
+            },
+            "ratio": 1.77778
+          },
+          {
+            "url": "/i/355281444.6.jpg",
+            "thumbnail": {
+              "x1": "/i/355281444.6.208x208s.jpg",
+              "x2": "/i/355281444.6.208x208.jpg"
+            },
+            "ratio": 1.77778
+          },
+          {
+            "url": "/i/355281444.7.jpg",
+            "thumbnail": {
+              "x1": "/i/355281444.7.208x208s.jpg",
+              "x2": "/i/355281444.7.208x208.jpg"
+            },
+            "ratio": 1.77778
+          },
+          {
+            "url": "/i/355281444.8.jpg",
+            "thumbnail": {
+              "x1": "/i/355281444.8.208x208s.jpg",
+              "x2": "/i/355281444.8.208x208.jpg"
+            },
+            "ratio": 1.77778
+          }
+        ],
+        "isAntisniperEnabled": false,
+        "isEndDateExtended": false,
+        "blocked": false,
+        "banned": false,
+        "delisted": false,
+        "isBargainAvailable": false,
+        "isFeatured": false,
+        "minRating": 0,
+        "paymentMethods": [
+          "CARD"
+        ],
+        "picsCount": 9,
+        "picsVersion": 0,
+        "price": 5500,
+        "normalizedPrice": 5500,
+        "quantity": 1,
+        "soldQuantity": 0,
+        "status": 0,
+        "seller": {
+          "displayName": "adk1",
+          "id": 832096,
+          "rating": 5702,
+          "isTrusted": true,
+          "hasEconomyDelivery": true,
+          "hasDiscounts": false,
+          "discountAction": null,
+          "pauseMessage": null,
+          "avatarURL": "/a/832096.120x120.jpg?6",
+          "avatarThumbnailURL": "/a/832096.120x120.jpg?6",
+          "isBanned": false,
+          "isOnHold": false,
+          "hasNewUserLimits": false
+        },
+        "startPrice": 5500,
+        "strikePrice": 0,
+        "tags": [
+          "lp",
+          "dc gore all these things",
+          "цветной винил",
+          "blue vinyl",
+          "limited edition",
+          "dc gore"
+        ],
+        "title": "DC GORE ALL THESE THINGS ЦВЕТНОЙ ВИНИЛ  BLUE VINYL LIMITED EDITION   2022  SEALED  ЗАПЕЧАТАН  LP №П3",
+        "type": "fixedPrice",
+        "markedAsBold": false,
+        "isTemporarilyBlocked": false,
+        "charityPercent": 0,
+        "hasReposts": false,
+        "isPremium": false,
+        "isSafeDealEnabled": false,
+        "isDiscountDisabled": false,
+        "ageCategory": "0"
+      },
+      {
+        "additionalProperties": [],
+        "beginDate": "2026-11-30T11:38:55.000Z",
+        "bidsCount": 0,
+        "categoryId": 2241,
+        "altCategoryId": null,
+        "city": {
+          "country": "Россия",
+          "countryId": 107,
+          "id": 78,
+          "name": "Челябинск",
+          "popularity": 29352,
+          "region": "Челябинская обл.",
+          "regionId": 5507,
+          "isNameUnique": true
+        },
+        "condition": 1,
+        "availability": 0,
+        "currency": "RUB",
+        "delivery": {
+          "abroadDelivery": 1,
+          "countryPrice": 300,
+          "localDelivery": 0,
+          "localPrice": 0,
+          "soloDelivery": false,
+          "worldPrice": 0
+        },
+        "endDate": "2026-12-07T11:38:55.000Z",
+        "watchCount": 0,
+        "hitsCount": 0,
+        "id": 363608934,
+        "newId": null,
+        "pictures": [
+          {
+            "url": "/i/363608934.0.jpg",
+            "thumbnail": {
+              "x1": "/i/363608934.0.208x208s.jpg",
+              "x2": "/i/363608934.0.208x208.jpg"
+            },
+            "ratio": 1.33333
+          },
+          {
+            "url": "/i/363608934.1.jpg",
+            "thumbnail": {
+              "x1": "/i/363608934.1.208x208s.jpg",
+              "x2": "/i/363608934.1.208x208.jpg"
+            },
+            "ratio": 1.33333
+          },
+          {
+            "url": "/i/363608934.2.jpg",
+            "thumbnail": {
+              "x1": "/i/363608934.2.208x208s.jpg",
+              "x2": "/i/363608934.2.208x208.jpg"
+            },
+            "ratio": 1.33333
+          },
+          {
+            "url": "/i/363608934.3.jpg",
+            "thumbnail": {
+              "x1": "/i/363608934.3.208x208s.jpg",
+              "x2": "/i/363608934.3.208x208.jpg"
+            },
+            "ratio": 1.33333
+          },
+          {
+            "url": "/i/363608934.4.jpg",
+            "thumbnail": {
+              "x1": "/i/363608934.4.208x208s.jpg",
+              "x2": "/i/363608934.4.208x208.jpg"
+            },
+            "ratio": 1.33333
+          },
+          {
+            "url": "/i/363608934.5.jpg",
+            "thumbnail": {
+              "x1": "/i/363608934.5.208x208s.jpg",
+              "x2": "/i/363608934.5.208x208.jpg"
+            },
+            "ratio": 1.33333
+          }
+        ],
+        "isAntisniperEnabled": false,
+        "isEndDateExtended": false,
+        "blocked": false,
+        "banned": false,
+        "delisted": false,
+        "isBargainAvailable": false,
+        "isFeatured": false,
+        "minRating": 0,
+        "paymentMethods": [
+          "CASH",
+          "BANK",
+          "CARD",
+          "YANDEX",
+          "WEBMONEY",
+          "CONTACT",
+          "TERMINAL",
+          "MAIL"
+        ],
+        "picsCount": 6,
+        "picsVersion": 0,
+        "price": 99,
+        "normalizedPrice": 99,
+        "quantity": 1,
+        "soldQuantity": 0,
+        "status": 0,
+        "seller": {
+          "displayName": "КАСЛ.ЗАВ.",
+          "id": 351567,
+          "rating": 6203,
+          "isTrusted": true,
+          "hasEconomyDelivery": true,
+          "hasDiscounts": false,
+          "discountAction": null,
+          "pauseMessage": null,
+          "avatarURL": "/a/351567.120x120.jpg?13",
+          "avatarThumbnailURL": "/a/351567.120x120.jpg?13",
+          "isBanned": false,
+          "isOnHold": false,
+          "hasNewUserLimits": false
+        },
+        "startPrice": 99,
+        "strikePrice": 150,
+        "tags": [
+          "чайковский",
+          "редкость",
+          "винил",
+          "ссср",
+          "грампластинка",
+          "классическая музыка",
+          "мелодия",
+          "виниловые пластинки",
+          "романсы",
+          "винил",
+          "lp",
+          "lp vinyl",
+          "коллекционирование",
+          "vinyl",
+          "грампластинки",
+          "бах",
+          "комплект",
+          "виниловая пластинка",
+          "орган",
+          "lp record",
+          "фортепиано",
+          "рихтер",
+          "толстой"
+        ],
+        "title": "Виниловая Пластинка Илья Словесник. Мы так любили \"Битлз\". Винил СССР (21105)",
+        "type": "auction",
+        "markedAsBold": false,
+        "isTemporarilyBlocked": false,
+        "charityPercent": 0,
+        "hasReposts": false,
+        "isPremium": false,
+        "isSafeDealEnabled": false,
+        "isDiscountDisabled": false,
+        "ageCategory": "0"
+      },
+      {
+        "additionalProperties": [
+          {
+            "categoryId": 2211,
+            "name": "Состояние",
+            "propertyId": 446,
+            "values": [
+              {
+                "value": "EX",
+                "valueId": 450
+              }
+            ]
+          }
+        ],
+        "beginDate": "2026-11-30T11:35:41.000Z",
+        "bidsCount": 0,
+        "categoryId": 13291,
+        "altCategoryId": null,
+        "city": {
+          "country": "Россия",
+          "countryId": 107,
+          "id": 48,
+          "name": "Орел",
+          "popularity": 7503,
+          "region": "Орловская обл.",
+          "regionId": 4633,
+          "isNameUnique": true
+        },
+        "condition": 1,
+        "availability": 0,
+        "currency": "RUB",
+        "delivery": {
+          "abroadDelivery": 2,
+          "countryPrice": 0,
+          "localDelivery": 0,
+          "localPrice": 0,
+          "soloDelivery": false,
+          "worldPrice": 0
+        },
+        "endDate": "2026-12-30T11:35:41.000Z",
+        "watchCount": 0,
+        "hitsCount": 0,
+        "id": 371442124,
+        "newId": null,
+        "pictures": [
+          {
+            "url": "/i/371442124.0.jpg",
+            "thumbnail": {
+              "x1": "/i/371442124.0.208x208s.jpg",
+              "x2": "/i/371442124.0.208x208.jpg"
+            },
+            "ratio": 1.33333
+          }
+        ],
+        "isAntisniperEnabled": false,
+        "isEndDateExtended": false,
+        "blocked": false,
+        "banned": false,
+        "delisted": false,
+        "isBargainAvailable": false,
+        "isFeatured": false,
+        "minRating": 0,
+        "paymentMethods": [
+          "CARD"
+        ],
+        "picsCount": 1,
+        "picsVersion": 0,
+        "price": 400,
+        "normalizedPrice": 400,
+        "quantity": 1,
+        "soldQuantity": 0,
+        "status": 0,
+        "seller": {
+          "displayName": "serg63",
+          "id": 343103,
+          "rating": 1820,
+          "isTrusted": true,
+          "hasEconomyDelivery": false,
+          "hasDiscounts": false,
+          "discountAction": null,
+          "pauseMessage": null,
+          "avatarURL": "/a/343103.120x120.jpg?6",
+          "avatarThumbnailURL": "/a/343103.120x120.jpg?6",
+          "isBanned": false,
+          "isOnHold": false,
+          "hasNewUserLimits": false
+        },
+        "startPrice": 400,
+        "strikePrice": 0,
+        "tags": [
+          "the shadows",
+          "винил",
+          "vinyl records",
+          "vinyl",
+          "lp vinyl",
+          "lp",
+          "japan"
+        ],
+        "title": "The Shadows – \"Live\" In Japan At Sankei Hall, Oct. 1969 70 japan 400 только винил",
+        "type": "fixedPrice",
+        "markedAsBold": false,
+        "isTemporarilyBlocked": false,
+        "charityPercent": 0,
+        "hasReposts": false,
+        "isPremium": false,
+        "isSafeDealEnabled": false,
+        "isDiscountDisabled": false,
+        "ageCategory": "0"
+      },
+      {
+        "additionalProperties": [],
+        "beginDate": "2026-11-30T11:34:41.000Z",
+        "bidsCount": 0,
+        "categoryId": 419,
+        "altCategoryId": null,
+        "city": {
+          "country": "Россия",
+          "countryId": 107,
+          "id": 58,
+          "name": "Самара",
+          "popularity": 34161,
+          "region": "Самарская обл.",
+          "regionId": 4891,
+          "isNameUnique": true
+        },
+        "condition": 1,
+        "availability": 0,
+        "currency": "RUB",
+        "delivery": {
+          "abroadDelivery": 2,
+          "countryPrice": 250,
+          "localDelivery": 2,
+          "localPrice": 0,
+          "soloDelivery": false,
+          "worldPrice": 650
+        },
+        "endDate": "2026-12-30T11:34:41.000Z",
+        "watchCount": 6,
+        "hitsCount": 0,
+        "id": 329051437,
+        "newId": null,
+        "pictures": [
+          {
+            "url": "/i/329051437.0.jpg",
+            "thumbnail": {
+              "x1": "/i/329051437.0.208x208s.jpg",
+              "x2": "/i/329051437.0.208x208.jpg"
+            },
+            "ratio": 1.33333
+          },
+          {
+            "url": "/i/329051437.1.jpg",
+            "thumbnail": {
+              "x1": "/i/329051437.1.208x208s.jpg",
+              "x2": "/i/329051437.1.208x208.jpg"
+            },
+            "ratio": 1.33333
+          }
+        ],
+        "isAntisniperEnabled": false,
+        "isEndDateExtended": false,
+        "blocked": false,
+        "banned": false,
+        "delisted": false,
+        "isBargainAvailable": false,
+        "isFeatured": false,
+        "minRating": 2,
+        "paymentMethods": [
+          "CASH",
+          "CARD"
+        ],
+        "picsCount": 2,
+        "picsVersion": 0,
+        "price": 2290,
+        "normalizedPrice": 2290,
+        "quantity": 1,
+        "soldQuantity": 0,
+        "status": 0,
+        "seller": {
+          "displayName": "Vinil_Akses",
+          "id": 350159,
+          "rating": 2510,
+          "isTrusted": true,
+          "hasEconomyDelivery": true,
+          "hasDiscounts": false,
+          "discountAction": null,
+          "pauseMessage": null,
+          "avatarURL": "/a/350159.120x120.jpg?12",
+          "avatarThumbnailURL": "/a/350159.120x120.jpg?12",
+          "isBanned": false,
+          "isOnHold": false,
+          "hasNewUserLimits": false
+        },
+        "startPrice": 2290,
+        "strikePrice": 0,
+        "tags": [
+          "japan",
+          "shell",
+          "вертушка",
+          "винил",
+          "винтаж",
+          "проигрыватель винила",
+          "шелл",
+          "япония",
+          "audio-technica",
+          "audio-technica at609",
+          "провода audio-technica at609"
+        ],
+        "title": "провода для шелла типа Audio-Technica AT609   #2",
+        "type": "fixedPrice",
+        "markedAsBold": false,
+        "isTemporarilyBlocked": false,
+        "charityPercent": 0,
+        "hasReposts": false,
+        "isPremium": false,
+        "isSafeDealEnabled": false,
+        "isDiscountDisabled": false,
+        "ageCategory": "0"
+      },
+      {
+        "additionalProperties": [],
+        "beginDate": "2026-11-30T11:34:24.000Z",
+        "bidsCount": 0,
+        "categoryId": 14422,
+        "altCategoryId": null,
+        "city": {
+          "country": "Сербия",
+          "countryId": 1131,
+          "id": 15575,
+          "name": "Нови-Сад",
+          "popularity": 35,
+          "region": "Воеводина",
+          "regionId": 11003,
+          "isNameUnique": true
+        },
+        "condition": 1,
+        "availability": 0,
+        "currency": "RUB",
+        "delivery": {
+          "abroadDelivery": 2,
+          "countryPrice": 0,
+          "localDelivery": 0,
+          "localPrice": 0,
+          "soloDelivery": false,
+          "worldPrice": 0
+        },
+        "endDate": "2026-12-30T11:34:24.000Z",
+        "watchCount": 14,
+        "hitsCount": 0,
+        "id": 312661697,
+        "newId": null,
+        "pictures": [
+          {
+            "url": "/i/312661697.0.jpg?1",
+            "thumbnail": {
+              "x1": "/i/312661697.0.208x208s.jpg?1",
+              "x2": "/i/312661697.0.208x208.jpg?1"
+            },
+            "ratio": 0.75
+          },
+          {
+            "url": "/i/312661697.1.jpg?1",
+            "thumbnail": {
+              "x1": "/i/312661697.1.208x208s.jpg?1",
+              "x2": "/i/312661697.1.208x208.jpg?1"
+            },
+            "ratio": 0.75
+          },
+          {
+            "url": "/i/312661697.2.jpg?1",
+            "thumbnail": {
+              "x1": "/i/312661697.2.208x208s.jpg?1",
+              "x2": "/i/312661697.2.208x208.jpg?1"
+            },
+            "ratio": 0.75
+          },
+          {
+            "url": "/i/312661697.3.jpg?1",
+            "thumbnail": {
+              "x1": "/i/312661697.3.208x208s.jpg?1",
+              "x2": "/i/312661697.3.208x208.jpg?1"
+            },
+            "ratio": 0.75
+          },
+          {
+            "url": "/i/312661697.4.jpg?1",
+            "thumbnail": {
+              "x1": "/i/312661697.4.208x208s.jpg?1",
+              "x2": "/i/312661697.4.208x208.jpg?1"
+            },
+            "ratio": 1
+          },
+          {
+            "url": "/i/312661697.5.jpg?1",
+            "thumbnail": {
+              "x1": "/i/312661697.5.208x208s.jpg?1",
+              "x2": "/i/312661697.5.208x208.jpg?1"
+            },
+            "ratio": 1
+          },
+          {
+            "url": "/i/312661697.6.jpg?1",
+            "thumbnail": {
+              "x1": "/i/312661697.6.208x208s.jpg?1",
+              "x2": "/i/312661697.6.208x208.jpg?1"
+            },
+            "ratio": 0.75
+          },
+          {
+            "url": "/i/312661697.7.jpg?1",
+            "thumbnail": {
+              "x1": "/i/312661697.7.208x208s.jpg?1",
+              "x2": "/i/312661697.7.208x208.jpg?1"
+            },
+            "ratio": 0.8112
+          },
+          {
+            "url": "/i/312661697.8.jpg?1",
+            "thumbnail": {
+              "x1": "/i/312661697.8.208x208s.jpg?1",
+              "x2": "/i/312661697.8.208x208.jpg?1"
+            },
+            "ratio": 0.75
+          }
+        ],
+        "isAntisniperEnabled": false,
+        "isEndDateExtended": false,
+        "blocked": false,
+        "banned": false,
+        "delisted": false,
+        "isBargainAvailable": false,
+        "isFeatured": false,
+        "minRating": 0,
+        "paymentMethods": [
+          "CASH",
+          "BANK",
+          "CARD"
+        ],
+        "picsCount": 9,
+        "picsVersion": 1,
+        "price": 5000,
+        "normalizedPrice": 5000,
+        "quantity": 1,
+        "soldQuantity": 0,
+        "status": 0,
+        "seller": {
+          "displayName": "Играющая в куклы",
+          "id": 2128376,
+          "rating": 200,
+          "isTrusted": true,
+          "hasEconomyDelivery": true,
+          "hasDiscounts": false,
+          "discountAction": null,
+          "pauseMessage": null,
+          "avatarURL": "/a/2128376.120x120.jpg?1",
+          "avatarThumbnailURL": "/a/2128376.120x120.jpg?1",
+          "isBanned": false,
+          "isOnHold": false,
+          "hasNewUserLimits": false
+        },
+        "startPrice": 5000,
+        "strikePrice": 0,
+        "tags": [
+          "ashton drake",
+          "эштон дрейк",
+          "реборн",
+          "реборн эштон дрейк",
+          "пупс в костюме оленя",
+          "силиконовый"
+        ],
+        "title": "Кукла Ashton Drake Эштон Дрейк в костюме оленя, силикон-винил. Реборн",
+        "type": "fixedPrice",
+        "markedAsBold": false,
+        "isTemporarilyBlocked": false,
+        "charityPercent": 0,
+        "hasReposts": false,
+        "isPremium": false,
+        "isSafeDealEnabled": false,
+        "isDiscountDisabled": false,
+        "ageCategory": "0"
+      },
+      {
+        "additionalProperties": [],
+        "beginDate": "2026-11-30T11:34:03.000Z",
+        "bidsCount": 0,
+        "categoryId": 2241,
+        "altCategoryId": null,
+        "city": {
+          "country": "Россия",
+          "countryId": 107,
+          "id": 78,
+          "name": "Челябинск",
+          "popularity": 29352,
+          "region": "Челябинская обл.",
+          "regionId": 5507,
+          "isNameUnique": true
+        },
+        "condition": 1,
+        "availability": 0,
+        "currency": "RUB",
+        "delivery": {
+          "abroadDelivery": 1,
+          "countryPrice": 300,
+          "localDelivery": 0,
+          "localPrice": 0,
+          "soloDelivery": false,
+          "worldPrice": 0
+        },
+        "endDate": "2026-12-07T11:34:03.000Z",
+        "watchCount": 0,
+        "hitsCount": 0,
+        "id": 363608742,
+        "newId": null,
+        "pictures": [
+          {
+            "url": "/i/363608742.0.jpg",
+            "thumbnail": {
+              "x1": "/i/363608742.0.208x208s.jpg",
+              "x2": "/i/363608742.0.208x208.jpg"
+            },
+            "ratio": 1.33333
+          },
+          {
+            "url": "/i/363608742.1.jpg",
+            "thumbnail": {
+              "x1": "/i/363608742.1.208x208s.jpg",
+              "x2": "/i/363608742.1.208x208.jpg"
+            },
+            "ratio": 1.33333
+          },
+          {
+            "url": "/i/363608742.2.jpg",
+            "thumbnail": {
+              "x1": "/i/363608742.2.208x208s.jpg",
+           

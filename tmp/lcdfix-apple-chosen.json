@@ -1,0 +1,492 @@
+[
+  {
+    "family": "apple-watch-lcd",
+    "model": "Watch S10 42mm",
+    "price": 11700,
+    "source": "Дисплей для Apple Watch S10 42 мм (100% оригинал) (обычное стекло)",
+    "score": 100
+  },
+  {
+    "family": "apple-watch-lcd",
+    "model": "Watch S10 46mm",
+    "price": 12000,
+    "source": "Дисплей для Apple Watch S10 46 мм (100% оригинал) (обычное стекло)",
+    "score": 100
+  },
+  {
+    "family": "apple-watch-lcd",
+    "model": "Watch S4 40mm",
+    "price": 8100,
+    "source": "Дисплей для Apple Watch S4 40 mm (переклей)(сапфир)",
+    "score": 0
+  },
+  {
+    "family": "apple-watch-lcd",
+    "model": "Watch S4 44mm",
+    "price": 6000,
+    "source": "Дисплей для Apple Watch S4 44 мм (100% оригинал) (обычное стекло)",
+    "score": 100
+  },
+  {
+    "family": "apple-watch-lcd",
+    "model": "Watch S5 40mm",
+    "price": 8700,
+    "source": "Дисплей для Apple Watch S5 40 mm (переклей)(сапфир)",
+    "score": 0
+  },
+  {
+    "family": "apple-watch-lcd",
+    "model": "Watch S5 44mm",
+    "price": 8100,
+    "source": "Дисплей для Apple Watch S5 44 mm (переклей)(обычное стекло)",
+    "score": 0
+  },
+  {
+    "family": "apple-watch-lcd",
+    "model": "Watch S6 40mm",
+    "price": 5500,
+    "source": "Дисплей для Apple Watch S6 40 мм (100% оригинал) (обычное стекло)",
+    "score": 100
+  },
+  {
+    "family": "apple-watch-lcd",
+    "model": "Watch S6 44mm",
+    "price": 9300,
+    "source": "Дисплей для Apple Watch S6 44 мм (100% оригинал) (сапфир)",
+    "score": 100
+  },
+  {
+    "family": "apple-watch-lcd",
+    "model": "Watch S7 41mm",
+    "price": 6900,
+    "source": "Дисплей для Apple Watch S7 41 мм (100% оригинал) (обычное стекло)",
+    "score": 100
+  },
+  {
+    "family": "apple-watch-lcd",
+    "model": "Watch S7 45mm",
+    "price": 6900,
+    "source": "Дисплей для Apple Watch S7 45 мм (100% оригинал) (обычное стекло)",
+    "score": 100
+  },
+  {
+    "family": "apple-watch-lcd",
+    "model": "Watch S8 41mm",
+    "price": 9000,
+    "source": "Дисплей для Apple Watch S8 41 мм (100% оригинал) (обычное стекло)",
+    "score": 100
+  },
+  {
+    "family": "apple-watch-lcd",
+    "model": "Watch S8 45mm",
+    "price": 9000,
+    "source": "Дисплей для Apple Watch S8 45 мм (100% оригинал) (обычное стекло)",
+    "score": 100
+  },
+  {
+    "family": "apple-watch-lcd",
+    "model": "Watch S9 45mm",
+    "price": 14500,
+    "source": "Дисплей для Apple Watch S9 45 мм (100% оригинал) (обычное стекло)",
+    "score": 100
+  },
+  {
+    "family": "apple-watch-lcd",
+    "model": "Watch SE/S5 40mm",
+    "price": 6900,
+    "source": "Дисплей для Apple Watch S5 / SE 40 мм (100% оригинал) (обычное стекло)",
+    "score": 100
+  },
+  {
+    "family": "apple-watch-lcd",
+    "model": "Watch SE/S5 44mm",
+    "price": 8000,
+    "source": "Дисплей для Apple Watch S5 / SE 44 мм (100% оригинал) (обычное стекло)",
+    "score": 100
+  },
+  {
+    "family": "ipad-lcd",
+    "model": "iPad 10",
+    "price": 11000,
+    "source": "Дисплей для Apple iPad 10 10.9 (2022) (A2696/A2757/A2777)",
+    "score": 0
+  },
+  {
+    "family": "ipad-lcd",
+    "model": "iPad 7/8/9 10.2",
+    "price": 5800,
+    "source": "Дисплей для Apple iPad 7 10.2 (2019) (A2197/A2198/A2200) / iPad 8 10.2 (2020) (A2428/A2429/A2270) / iPad 9 10.2 (2021) (A2602/A2603/A2604)",
+    "score": 0
+  },
+  {
+    "family": "ipad-lcd",
+    "model": "iPad Air 1 / iPad 5",
+    "price": 4500,
+    "source": "Дисплей для Apple iPad Air (A1474/A1475/A1476) / iPad 5 9.7 (2017) (A1822/A1823)",
+    "score": 0
+  },
+  {
+    "family": "ipad-lcd",
+    "model": "iPad Air 11 M2",
+    "price": 22500,
+    "source": "Дисплей для Apple iPad Air 11 M2 2024",
+    "score": 0
+  },
+  {
+    "family": "ipad-lcd",
+    "model": "iPad Air 13 M2",
+    "price": 22500,
+    "source": "Дисплей для Apple iPad Air 13 M2 2024",
+    "score": 0
+  },
+  {
+    "family": "ipad-lcd",
+    "model": "iPad Air 2",
+    "price": 6600,
+    "source": "Дисплей для iPad Air 2 (переклей)(черный)",
+    "score": 0
+  },
+  {
+    "family": "ipad-lcd",
+    "model": "iPad Air 3",
+    "price": 9000,
+    "source": "Дисплей для Apple iPad Air 3 (белый) переклеенный",
+    "score": 10
+  },
+  {
+    "family": "ipad-lcd",
+    "model": "iPad Air 4/5",
+    "price": 13000,
+    "source": "Дисплей для Apple iPad Air 5 / Air 4",
+    "score": 0
+  },
+  {
+    "family": "ipad-lcd",
+    "model": "iPad Pro 10.5",
+    "price": 9000,
+    "source": "Дисплей для Apple iPad Pro 10.5 (черный) переклеенный",
+    "score": 10
+  },
+  {
+    "family": "ipad-lcd",
+    "model": "iPad Pro 11 (2018/2020)",
+    "price": 14000,
+    "source": "Дисплей для Apple iPad Pro 11.0 (2018)/(2020)",
+    "score": 0
+  },
+  {
+    "family": "ipad-lcd",
+    "model": "iPad Pro 11 (2021/2022)",
+    "price": 16000,
+    "source": "Дисплей для Apple iPad Pro 11 (2021)(2022)",
+    "score": 0
+  },
+  {
+    "family": "ipad-lcd",
+    "model": "iPad Pro 11 M4",
+    "price": 59000,
+    "source": "Дисплей для Apple iPad Pro 11 M4 2024",
+    "score": 0
+  },
+  {
+    "family": "ipad-lcd",
+    "model": "iPad Pro 12.9 (2018/2020)",
+    "price": 15200,
+    "source": "Дисплей для Apple iPad Pro 12.9 (2018)(2020)",
+    "score": 0
+  },
+  {
+    "family": "ipad-lcd",
+    "model": "iPad Pro 12.9 (2021/2022)",
+    "price": 24500,
+    "source": "Дисплей для Apple iPad Pro 12.9 5 Gen (2021-2022)",
+    "score": 0
+  },
+  {
+    "family": "ipad-lcd",
+    "model": "iPad Pro 13 M4",
+    "price": 62900,
+    "source": "Дисплей для Apple iPad Pro 13 M4 2024",
+    "score": 0
+  },
+  {
+    "family": "ipad-lcd",
+    "model": "iPad Pro 9.7",
+    "price": 7500,
+    "source": "Дисплей для Apple iPad Pro 9,7 (черный)",
+    "score": 0
+  },
+  {
+    "family": "ipad-lcd",
+    "model": "iPad mini 4",
+    "price": 6500,
+    "source": "Дисплей для iPad mini 4 (переклей)(белый)",
+    "score": 0
+  },
+  {
+    "family": "ipad-lcd",
+    "model": "iPad mini 5",
+    "price": 6900,
+    "source": "Дисплей для iPad mini 5 (переклей)(ЧЕРНЫЙ)",
+    "score": 0
+  },
+  {
+    "family": "ipad-lcd",
+    "model": "iPad mini 6",
+    "price": 12000,
+    "source": "Дисплей для Apple iPad mini 6 (FOG)",
+    "score": 0
+  },
+  {
+    "family": "iphone-retina",
+    "model": "iPhone 11",
+    "price": 3400,
+    "source": "Дисплей для Apple iPhone 11 (100% Оригинал Снятый) (с чипом)",
+    "score": 120
+  },
+  {
+    "family": "iphone-retina",
+    "model": "iPhone 5s / SE (2016)",
+    "price": 1200,
+    "source": "Дисплей для Apple iPhone 5s / iPhone SE (черный) (Переклееный Оригинал)",
+    "score": 10
+  },
+  {
+    "family": "iphone-retina",
+    "model": "iPhone 6",
+    "price": 700,
+    "source": "Дисплей для Apple iPhone 6s (белый) (Переклееный Оригинал)",
+    "score": 10
+  },
+  {
+    "family": "iphone-retina",
+    "model": "iPhone 6 Plus",
+    "price": 700,
+    "source": "Дисплей для Apple iPhone 6 Plus (белый) (Переклееный Оригинал)",
+    "score": 10
+  },
+  {
+    "family": "iphone-retina",
+    "model": "iPhone 7",
+    "price": 1000,
+    "source": "Дисплей для Apple iPhone 7 (белый) (Переклееный Оригинал)",
+    "score": 10
+  },
+  {
+    "family": "iphone-retina",
+    "model": "iPhone 7 Plus",
+    "price": 1500,
+    "source": "Дисплей для Apple iPhone 7 Plus DTP/C3F (черный) (Переклееный Оригинал)",
+    "score": 10
+  },
+  {
+    "family": "iphone-retina",
+    "model": "iPhone 8 / SE (2020/2022)",
+    "price": 1800,
+    "source": "Дисплей для Apple iPhone 8 / SE 2020/22 (черный) (Переклееный Оригинал)",
+    "score": 10
+  },
+  {
+    "family": "iphone-retina",
+    "model": "iPhone 8 Plus",
+    "price": 2000,
+    "source": "Дисплей для Apple iPhone 8 Plus DTP (черный) (Оригинал 100%)",
+    "score": 100
+  },
+  {
+    "family": "iphone-retina",
+    "model": "iPhone XR",
+    "price": 1200,
+    "source": "Дисплей для Apple iPhone XR (Переклееный Оригинал)",
+    "score": 10
+  },
+  {
+    "family": "iphone-super-retina",
+    "model": "iPhone 11 Pro",
+    "price": 4000,
+    "source": "Дисплей для Apple iPhone 11 Pro (Переклееный Оригинал)",
+    "score": 10
+  },
+  {
+    "family": "iphone-super-retina",
+    "model": "iPhone 11 Pro Max",
+    "price": 4900,
+    "source": "Дисплей для Apple iPhone 11 Pro Max (Переклеенный оригинал)",
+    "score": 10
+  },
+  {
+    "family": "iphone-super-retina",
+    "model": "iPhone 12 / 12 Pro",
+    "price": 6200,
+    "source": "Дисплей для Apple iPhone 12 / 12 Pro (Оригинал 100%)",
+    "score": 100
+  },
+  {
+    "family": "iphone-super-retina",
+    "model": "iPhone 12 Pro Max",
+    "price": 14000,
+    "source": "Дисплей для Apple iPhone 12 Pro Max (Оригинал 100%)",
+    "score": 100
+  },
+  {
+    "family": "iphone-super-retina",
+    "model": "iPhone 12 mini",
+    "price": 6500,
+    "source": "Дисплей для Apple iPhone 12 mini (Оригинал 100%)",
+    "score": 100
+  },
+  {
+    "family": "iphone-super-retina",
+    "model": "iPhone 13",
+    "price": 7600,
+    "source": "Дисплей для Apple iPhone 13 (Оригинал 100%)",
+    "score": 100
+  },
+  {
+    "family": "iphone-super-retina",
+    "model": "iPhone 13 Pro",
+    "price": 9000,
+    "source": "Дисплей для Apple iPhone 13 Pro (Оригинал 100%)(Снятый)",
+    "score": 120
+  },
+  {
+    "family": "iphone-super-retina",
+    "model": "iPhone 13 Pro Max",
+    "price": 12000,
+    "source": "Дисплей для Apple iPhone 13 Pro Max (Оригинал 100%)",
+    "score": 100
+  },
+  {
+    "family": "iphone-super-retina",
+    "model": "iPhone 13 mini",
+    "price": 12600,
+    "source": "Дисплей для Apple iPhone 13 mini (Оригинал 100%)",
+    "score": 100
+  },
+  {
+    "family": "iphone-super-retina",
+    "model": "iPhone 14",
+    "price": 8900,
+    "source": "Дисплей для Apple iPhone 14 (Оригинал 100%)",
+    "score": 100
+  },
+  {
+    "family": "iphone-super-retina",
+    "model": "iPhone 14 Plus",
+    "price": 13500,
+    "source": "Дисплей для Apple iPhone 14 Plus (Оригинал 100%)",
+    "score": 100
+  },
+  {
+    "family": "iphone-super-retina",
+    "model": "iPhone 14 Pro",
+    "price": 17000,
+    "source": "Дисплей для Apple iPhone 14 Pro (Оригинал 100%)",
+    "score": 100
+  },
+  {
+    "family": "iphone-super-retina",
+    "model": "iPhone 14 Pro Max",
+    "price": 18000,
+    "source": "Дисплей для Apple iPhone 14 Pro Max (Оригинал 100%)",
+    "score": 100
+  },
+  {
+    "family": "iphone-super-retina",
+    "model": "iPhone 15",
+    "price": 14800,
+    "source": "Дисплей для Apple iPhone 15 (Оригинал 100%)",
+    "score": 100
+  },
+  {
+    "family": "iphone-super-retina",
+    "model": "iPhone 15 Plus",
+    "price": 14500,
+    "source": "Дисплей для Apple iPhone 15 Plus (Оригинал 100%)",
+    "score": 100
+  },
+  {
+    "family": "iphone-super-retina",
+    "model": "iPhone 15 Pro",
+    "price": 19000,
+    "source": "Дисплей для Apple iPhone 15 Pro (Оригинал 100%)",
+    "score": 100
+  },
+  {
+    "family": "iphone-super-retina",
+    "model": "iPhone 15 Pro Max",
+    "price": 22000,
+    "source": "Дисплей для Apple iPhone 15 Pro Max (Оригинал 100%)",
+    "score": 100
+  },
+  {
+    "family": "iphone-super-retina",
+    "model": "iPhone 16",
+    "price": 14000,
+    "source": "Дисплей для Apple iPhone 16 (Оригинал 100%)",
+    "score": 100
+  },
+  {
+    "family": "iphone-super-retina",
+    "model": "iPhone 16 Pro",
+    "price": 22000,
+    "source": "Дисплей для Apple iPhone 16 Pro (Снятый Оригинал 100%)",
+    "score": 120
+  },
+  {
+    "family": "iphone-super-retina",
+    "model": "iPhone 16 Pro Max",
+    "price": 23500,
+    "source": "Дисплей для Apple iPhone 16 Pro Max (снятый оригинал 100%)",
+    "score": 120
+  },
+  {
+    "family": "iphone-super-retina",
+    "model": "iPhone 17",
+    "price": 31000,
+    "source": "Дисплей для Apple iPhone 17 (Оригинал 100%) (снятый)",
+    "score": 120
+  },
+  {
+    "family": "iphone-super-retina",
+    "model": "iPhone 17 Air",
+    "price": 42000,
+    "source": "Дисплей для Apple iPhone 17 Air (Оригинал 100%) (снятый)",
+    "score": 120
+  },
+  {
+    "family": "iphone-super-retina",
+    "model": "iPhone 17 Pro",
+    "price": 26800,
+    "source": "Дисплей для Apple iPhone 17 Pro (Оригинал 100%) (снятый)",
+    "score": 120
+  },
+  {
+    "family": "iphone-super-retina",
+    "model": "iPhone 17 Pro Max",
+    "price": 29800,
+    "source": "Дисплей для Apple iPhone 17 Pro Max (Оригинал 100%) (снятый)",
+    "score": 120
+  },
+  {
+    "family": "iphone-super-retina",
+    "model": "iPhone X",
+    "price": 2500,
+    "source": "Дисплей для Apple iPhone X (Переклееный Оригинал)",
+    "score": 10
+  },
+  {
+    "family": "iphone-super-retina",
+    "model": "iPhone XS",
+    "price": 1500,
+    "source": "Дисплей для Apple iPhone XS (Переклееный Оригинал)",
+    "score": 10
+  },
+  {
+    "family": "iphone-super-retina",
+    "model": "iPhone XS Max",
+    "price": 3000,
+    "source": "Дисплей для Apple iPhone XS Max (Переклееный Оригинал)",
+    "score": 10
+  }
+]

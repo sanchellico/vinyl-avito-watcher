@@ -1,0 +1,20 @@
+[
+  {
+    "artist": "Pink Floyd",
+    "album": "The Dark Side of the Moon",
+    "max_price": 5000,
+    "keywords": ["dark side of the moon", "dark side", "dsotm"]
+  },
+  {
+    "artist": "The Beatles",
+    "album": "Abbey Road",
+    "max_price": 4000,
+    "keywords": ["abbey road"]
+  },
+  {
+    "artist": "Miles Davis",
+    "album": "",
+    "max_price": 8000,
+    "keywords": ["miles davis"]
+  }
+]
