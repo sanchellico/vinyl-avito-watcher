@@ -260,14 +260,81 @@ def partition_vinyl(
     return vinyl, other
 
 
+def _post_json(
+    body: dict[str, Any],
+    *,
+    headers: dict[str, str],
+    proxy: str | None,
+) -> tuple[int, dict | None, str]:
+    payload_text = json.dumps(body, ensure_ascii=False)
+    try:
+        from curl_cffi import requests as crequests
+
+        last_err: Exception | None = None
+        for attempt in range(1, 4):
+            try:
+                r = crequests.post(
+                    API_URL,
+                    impersonate="chrome131",
+                    timeout=45,
+                    headers=headers,
+                    data=payload_text,
+                    **_proxy_kwargs(proxy),
+                )
+                text = r.text or ""
+                if r.status_code == 200:
+                    try:
+                        return r.status_code, r.json(), text
+                    except json.JSONDecodeError:
+                        last_err = RuntimeError(f"bad json: {text[:200]}")
+                else:
+                    last_err = RuntimeError(f"HTTP {r.status_code}: {text[:200]}")
+                log.warning("Meshok attempt %s HTTP %s", attempt, r.status_code)
+                time.sleep(0.8 + random.random())
+            except Exception as e:
+                last_err = e
+                log.warning("Meshok attempt %s failed: %s", attempt, e)
+                time.sleep(0.8 + random.random())
+        raise RuntimeError(f"Meshok fetch failed: {last_err}")
+    except ImportError:
+        pass
+
+    # Fallback: stdlib requests (нет curl_cffi в окружении)
+    import requests as pyrequests
+
+    last_err: Exception | None = None
+    for attempt in range(1, 4):
+        try:
+            r = pyrequests.post(
+                API_URL,
+                timeout=45,
+                headers=headers,
+                data=payload_text.encode("utf-8"),
+                **_proxy_kwargs(proxy),
+            )
+            text = r.text or ""
+            if r.status_code == 200:
+                try:
+                    return r.status_code, r.json(), text
+                except json.JSONDecodeError:
+                    last_err = RuntimeError(f"bad json: {text[:200]}")
+            else:
+                last_err = RuntimeError(f"HTTP {r.status_code}: {text[:200]}")
+            log.warning("Meshok requests attempt %s HTTP %s", attempt, r.status_code)
+            time.sleep(0.8 + random.random())
+        except Exception as e:
+            last_err = e
+            log.warning("Meshok requests attempt %s failed: %s", attempt, e)
+            time.sleep(0.8 + random.random())
+    raise RuntimeError(f"Meshok fetch failed: {last_err}")
+
+
 def _post_get_items(
     filt: dict[str, Any],
     *,
     referer: str,
     proxy: str | None,
 ) -> list[Listing]:
-    from curl_cffi import requests as crequests
-
     body = {
         "sellerMode": False,
         "filter": filt,
@@ -286,30 +353,7 @@ def _post_get_items(
         "meshok-locale": "ru",
     }
 
-    last_err: Exception | None = None
-    payload: dict | None = None
-    for attempt in range(1, 4):
-        try:
-            r = crequests.post(
-                API_URL,
-                impersonate="chrome131",
-                timeout=45,
-                headers=headers,
-                data=json.dumps(body, ensure_ascii=False),
-                **_proxy_kwargs(proxy),
-            )
-            if r.status_code == 200:
-                payload = r.json()
-                break
-            last_err = RuntimeError(f"HTTP {r.status_code}: {(r.text or '')[:200]}")
-            log.warning("Meshok attempt %s HTTP %s", attempt, r.status_code)
-            time.sleep(0.8 + random.random())
-        except Exception as e:
-            last_err = e
-            log.warning("Meshok attempt %s failed: %s", attempt, e)
-            time.sleep(0.8 + random.random())
-    else:
-        raise RuntimeError(f"Meshok fetch failed: {last_err}")
+    _status, payload, _raw = _post_json(body, headers=headers, proxy=proxy)
 
     if not isinstance(payload, dict):
         raise RuntimeError("Meshok returned non-object JSON")
@@ -443,6 +487,34 @@ def fetch_search(
             by_id.setdefault(listing.item_id, listing)
 
     out = list(by_id.values())
+
+    q = (query or "").strip()
+    if not out and q:
+        try:
+            broad = _fetch_one_category(
+                q,
+                category_id=None,
+                page=page,
+                page_size=page_size,
+                proxy=proxy,
+                price_start=price_start,
+                price_end=price_end,
+                excluded_category_ids=excl,
+            )
+            vinyl_only = [x for x in broad if is_vinyl_listing(x)]
+            for listing in vinyl_only:
+                by_id.setdefault(listing.item_id, listing)
+            if vinyl_only:
+                out = list(by_id.values())
+                log.info(
+                    "meshok query=%r broad search -> %s vinyl (was 0 in cat %s)",
+                    q,
+                    len(vinyl_only),
+                    cats,
+                )
+        except Exception as e:
+            log.warning("meshok broad fallback failed for %r: %s", q, e)
+
     log.info(
         "meshok query=%r page=%s cats=%s excl=%s -> %s items",
         query,

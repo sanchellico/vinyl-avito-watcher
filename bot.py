@@ -216,7 +216,7 @@ def _parse_artist_album_price(body: str) -> tuple[str, str, int | None] | None:
     body = body.strip()
     if not body:
         return None
-    parts = re.split(r"\s+[—\-–]\s+", body, maxsplit=1)
+    parts = re.split(r"\s*[-–—]\s+", body, maxsplit=1)
     if len(parts) == 2:
         artist, album = parts[0].strip(), parts[1].strip()
         if not artist or not album:
@@ -651,7 +651,43 @@ def search_album_once(
     hits: list[tuple[int, object, str]] = []  # score, listing, source
     notes: list[str] = []
 
-    if use_avito:
+    def _collect_meshok() -> None:
+        if not cfg.get("meshok_enabled", True):
+            notes.append("Meshok выключен в config")
+            return
+        try:
+            listings = fetch_meshok_search(
+                query,
+                category_id=cfg.get("meshok_category_id") or MESHOK_DEFAULT_CATEGORY,
+                category_ids=cfg.get("meshok_category_ids"),
+                page=1,
+                page_size=30,
+                proxy=cfg.get("meshok_proxy"),
+            )
+            raw_n = len(listings)
+            matched = 0
+            for listing in listings:
+                score = watch_match_score(listing.title, want)
+                if score <= 0:
+                    continue
+                if (
+                    max_price is not None
+                    and listing.price is not None
+                    and listing.price > max_price
+                ):
+                    continue
+                matched += 1
+                hits.append((score, listing, "Meshok"))
+            if raw_n and not matched:
+                notes.append(
+                    f"Meshok: {raw_n} лотов в выдаче, 0 подошли по исполнителю/альбому/цене"
+                )
+            elif not raw_n:
+                notes.append("Meshok: пустая выдача (попробуйте короче запрос или /meshok Artist - Album)")
+        except Exception as e:
+            notes.append(f"Meshok: {e}")
+
+    def _collect_avito() -> None:
         try:
             for listing in fetch_search(
                 avito_q,
@@ -675,30 +711,11 @@ def search_album_once(
         except Exception as e:
             notes.append(f"Avito: {e}")
 
+    # Meshok first — Avito proxy часто висит минутами
     if use_meshok:
-        if not cfg.get("meshok_enabled", True):
-            notes.append("Meshok выключен в config")
-        else:
-            try:
-                for listing in fetch_meshok_search(
-                    query,
-                    category_id=cfg.get("meshok_category_id") or MESHOK_DEFAULT_CATEGORY,
-                    category_ids=cfg.get("meshok_category_ids"),
-                    page=1,
-                    proxy=cfg.get("meshok_proxy"),
-                ):
-                    score = watch_match_score(listing.title, want)
-                    if score <= 0:
-                        continue
-                    if (
-                        max_price is not None
-                        and listing.price is not None
-                        and listing.price > max_price
-                    ):
-                        continue
-                    hits.append((score, listing, "Meshok"))
-            except Exception as e:
-                notes.append(f"Meshok: {e}")
+        _collect_meshok()
+    if use_avito:
+        _collect_avito()
 
     # dedupe by item_id, keep best score
     best: dict[str, tuple[int, object, str]] = {}
@@ -863,8 +880,29 @@ def handle_command(cfg: dict, store: Store, tg: Telegram, message: dict) -> None
         tg.send_message(chat_id, HELP_TEXT)
         return
 
+    if cmd == "/whoami":
+        uname = user.get("username") or "—"
+        admins = cfg.get("admin_ids") or []
+        tg.send_message(
+            chat_id,
+            f"Ваш Telegram id: <code>{uid}</code>\n"
+            f"@{_esc_html(uname)}\n"
+            f"admin_ids в боте: <code>{admins}</code>\n"
+            + (
+                "Доступ: да ✅"
+                if is_admin(cfg, uid)
+                else "Доступ: нет — попросите добавить id в config admin_ids"
+            ),
+        )
+        return
+
     if not is_admin(cfg, uid):
-        tg.send_message(chat_id, "Нет доступа.")
+        tg.send_message(
+            chat_id,
+            "Нет доступа.\n"
+            f"Ваш id: <code>{uid}</code> — добавьте в <code>admin_ids</code> в config "
+            "(или /whoami для проверки).",
+        )
         return
 
     # Remember first admin if list empty
@@ -1391,7 +1429,7 @@ def _unwatch_parse(store: Store, body: str) -> list[dict]:
     if re.fullmatch(r"\d+", body):
         row = store.remove_watch(int(body))
         return [row] if row else []
-    parts = re.split(r"\s+[—\-–]\s+", body, maxsplit=1)
+    parts = re.split(r"\s*[-–—]\s+", body, maxsplit=1)
     if len(parts) == 2 and parts[0].strip() and parts[1].strip():
         return store.remove_watches_matching(parts[0].strip(), parts[1].strip())
     return store.remove_watches_matching(body.strip(), None)
